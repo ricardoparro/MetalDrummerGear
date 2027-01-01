@@ -1486,7 +1486,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Charlie Benante's drum setup on Anthrax's Persistence of Time (1990). Tama Artstar Custom kit, Paiste cymbals, chain-drive pedal setup — the final Joey Belladonna-era album that went Platinum in the US.",
     "ogImage": "/images/albums/persistence-of-time-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Island Records",
     "producer": "Mark Dodson, Anthrax"
@@ -4282,10 +4282,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Inferno's most technically demanding pre-Satanist performance: Pearl Reference Series, Paiste Signature Dark Energy cymbals, sub-200ms blast beats across Evangelion's suffocating blackened death arrangements.",
     "ogImage": "/images/albums/evangelion-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
-    "producer": "Behemoth / Wojtek & Sławek Wiesławski"
+    "producer": "Behemoth, Daniel Bergstrand, Wojciech and Sławomir Wiesławski; mixed by Colin Richardson"
   },
   "zos-kia-cultus-drum-setup": {
     "moduleFile": "inferno",
@@ -4330,10 +4330,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Inferno's Pearl Masters BRX kit on Behemoth's Demigod (2004). The breakthrough album that first charted in the US: Pearl Masters BRX shells, Paiste Signature Dark Energy cymbals, and 240+ BPM blast beats that defined blackened death metal worldwide.",
     "ogImage": "/images/albums/demigod-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Avantgarde Music / Metal Blade Records",
-    "producer": "Behemoth"
+    "producer": "Nergal; mixed by Daniel Bergstrand"
   },
   "the-apostasy-drum-setup": {
     "moduleFile": "inferno",
@@ -4354,10 +4354,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover Inferno's drum kit on Behemoth's The Apostasy (2007) — the blackened death metal album that bridged Demigod and Evangelion. Pearl Masters BRX shells, Paiste Dark Energy cymbals, and orchestral tympani for a massive war-metal drum sound.",
     "ogImage": "/images/albums/the-apostasy-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Metal Blade Records / Regain Records",
-    "producer": "Behemoth / Wojtek & Sławek Wiesławski"
+    "producer": "Nergal and Arkadiusz \"Malta\" Malczewski; mixed by Daniel Bergstrand"
   },
   "opvs-contra-natvram-drum-setup": {
     "moduleFile": "inferno",
@@ -7744,7 +7744,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's Somewhere in Time (1986). Discover the Yamaha Recording Custom kit, Roland electronic drum pads, and dry snare tuning that defined Nicko McBrain's performance on Iron Maiden's most electronically ambitious album.",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "EMI",
     "producer": "Martin Birch"

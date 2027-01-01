@@ -1,20 +1,20 @@
 # Ænima Drum Setup: Danny Carey's 1996 Tool Kit Breakdown
 
-> Complete breakdown of Danny Carey's drum gear on Tool's Ænima (1996). Discover the Paiste 2002 cymbals, why the mid-90s drum kit brand isn't publicly documented, and how 'Forty Six & 2' was recorded at Grandmaster Recording in Los Angeles.
+> Complete breakdown of Danny Carey's drum gear on Tool's Ænima (1996). Discover the Paiste 2002 cymbals, why the mid-90s drum kit brand isn't publicly documented, and how 'Forty Six & 2' was recorded with producer David Bottrill.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Danny Carey](/llms/drummers/danny-carey.md)
 **Band / Album:** Tool — *Ænima* (1996)
 **Genre:** Progressive Metal / Alternative Metal
 **Label:** Zoo Entertainment / Volcano Records
-**Studio:** Grandmaster Recording, Los Angeles
+**Studio:** Ocean Way Recording, Hollywood; The Hook, North Hollywood (mixed at Larrabee Sound Studios)
 **Producer:** David Bottrill & Tool
 
 ## Overview
 
 Released on <time datetime="1996-09-17">September 17, 1996</time>, Tool's "Ænima" is widely regarded as one of the most influential metal albums ever made — and the drum performances Danny Carey delivered on it are a significant reason why. Complex, dynamic, and rooted in a gear setup that would change dramatically by the time Lateralus arrived in 2001, Ænima captures Carey at a raw creative peak.
 
-The album was recorded at Grandmaster Recording in Los Angeles — then known as Hollywood Sound Recorders — with producer David Bottrill at the controls. Bottrill brought a clarity to the drum sound that separated Ænima from the muddier production of many mid-90s metal records, capturing the full weight and complexity of Carey's playing without sacrificing detail.
+The album was recorded at Ocean Way Recording in Hollywood and The Hook in North Hollywood, produced by Tool and David Bottrill, and mixed at Larrabee Sound Studios. Bottrill brought a clarity to the drum sound that separated Ænima from the muddier production of many mid-90s metal records, capturing the full weight and complexity of Carey's playing without sacrificing detail.
 
 At the time of the Ænima sessions, Danny was building his reputation as one of rock's most innovative drummers. His specific drum kit and pedal brand for 1996 aren't publicly documented — no period interview, endorsement listing, or verified photograph names them, and his confirmed Sonor SQ2 Heavy Beech setup didn't arrive until years later. What is confirmed is the cymbal setup: Paiste 2002s, not the Signature series he'd adopt for Fear Inoculum.
 
@@ -33,7 +33,7 @@ This is the gear that powered "Stinkfist," "Eulogy," "H.," and "Forty Six & 2" �
 
 No period interview, endorsement listing, or verified photograph documents the specific drum kit brand or model Danny Carey played on Ænima. Danny's well-documented Sonor SQ2 Heavy Beech setup didn't arrive until years later, so the 1996 kit sits outside any confirmed endorsement trail.
 
-What is confirmed about the Ænima sessions comes from the production context: they were tracked at Grandmaster Recording in Los Angeles under producer David Bottrill, who allowed the natural sound of the kit to breathe in the recording — minimal gating, natural decay — which contributed to the organic, powerful drum sound throughout the album. The cymbal setup was Paiste 2002 (Danny's documented Paiste relationship dates back to the 1990s). Without a source naming the drum kit itself, this page won't assign Danny a specific brand, shell material, or tom configuration for this era.
+What is confirmed about the Ænima sessions comes from the production context: they were tracked at Ocean Way Recording in Hollywood and The Hook in North Hollywood under producer David Bottrill, who allowed the natural sound of the kit to breathe in the recording — minimal gating, natural decay — which contributed to the organic, powerful drum sound throughout the album. The cymbal setup was Paiste 2002 (Danny's documented Paiste relationship dates back to the 1990s). Without a source naming the drum kit itself, this page won't assign Danny a specific brand, shell material, or tom configuration for this era.
 
 If reliable documentation of Danny's actual mid-90s kit surfaces, this section will be updated.
 
@@ -49,7 +49,7 @@ The 2002's characteristic brilliance suited the raw, aggressive character of Æn
 
 The 14" Sound Edge hi-hats provided crisp articulation for Danny's intricate patterns. In "Forty Six & 2," the hi-hat work is as complex as any other element of the track — open and closed patterns weaving through the polyrhythmic groove. The Sound Edge serration on the bottom cymbal maintained definition even when the hat was slightly open, crucial for the nuanced dynamics Danny employed.
 
-The 18" crash served as the primary accent cymbal throughout the album, its full, projecting sound filling the Grandmaster Recording room mics. Producer David Bottrill's microphone placement captured both the direct stick attack and the long sustain of the 2002, adding dimension to what might otherwise have been a one-dimensional cymbal sound.
+The 18" crash served as the primary accent cymbal throughout the album, with a full, projecting sound. Producer David Bottrill's microphone placement captured both the direct stick attack and the long sustain of the 2002, adding dimension to what might otherwise have been a one-dimensional cymbal sound.
 
 By the time Lateralus was recorded (2000-2001), Danny had transitioned to Paiste's more sophisticated Signature and Traditional series. Looking back, the 2002s on Ænima have a raw, immediate quality that fits the album's more visceral character — darker and more complex than Lateralus, but no less intense.
 
@@ -66,7 +66,6 @@ For drummers studying Danny Carey's evolution, the Ænima era is essential:
 - **Gear serves the music**: The 2002s' aggression matched Ænima's character; they were replaced when the music evolved
 - **Complexity can groove**: "Forty Six & 2" is technically demanding and physically compelling simultaneously
 - **Sourcing matters**: This page won't assign a specific drum kit or pedal brand to Danny's 1996 setup without documentation
-- **Room sound matters**: Grandmaster Recording's natural ambience is as much an instrument as Danny's kit
 
 Ænima is widely considered Tool's most influential album. Its drum performances are a central reason why — and understanding the gear behind them is the first step to understanding how Danny Carey became one of rock's greatest drummers.
 
@@ -74,7 +73,7 @@ For drummers studying Danny Carey's evolution, the Ænima era is essential:
 
 ## Key Facts
 
-- Recorded at Grandmaster Recording, Los Angeles in 1996 with producer David Bottrill
+- Recorded at Ocean Way Recording (Hollywood) and The Hook (North Hollywood), produced by Tool and David Bottrill
 - Drum kit brand for the 1996 sessions isn't publicly documented — predates Danny's confirmed Sonor setup
 - Paiste 2002 cymbals rather than the Signature series used from Lateralus onward
 - Bass drum pedal and hi-hat stand brand for this era aren't publicly documented
@@ -82,7 +81,7 @@ For drummers studying Danny Carey's evolution, the Ænima era is essential:
 - Album debuted at #2 on Billboard 200 and remains Tool's most acclaimed early work
 - Drum kit brand and model for the Ænima sessions are not publicly documented
 - Predates Danny's confirmed Sonor SQ2 setup, which arrived years later
-- Recorded at Grandmaster Recording under producer David Bottrill
+- Recorded at Ocean Way Recording and The Hook under producer David Bottrill
 - This page does not guess at gear specifics that aren't sourced
 - Estimated kit value: Unconfirmed
 - Estimated snare value: Unconfirmed
@@ -103,7 +102,7 @@ A: Danny Carey's bass drum pedal for Ænima isn't publicly documented. No source
 
 **Q: How was 'Forty Six & 2' recorded?**
 
-A: 'Forty Six & 2' was recorded at Grandmaster Recording in Los Angeles with producer David Bottrill. The track's complex polyrhythmic groove was captured with a standard but carefully placed microphone setup — Sennheiser MD421s on toms, Shure SM57 on the snare, AKG D112 on the kick, and Neumann overheads. Bottrill preserved natural drum room ambience and minimal gating, which gave the track its organic, live feel. Danny's ghost note-heavy technique is clearly audible in the recording.
+A: 'Forty Six & 2' was recorded during the Ænima sessions at Ocean Way Recording in Hollywood and The Hook in North Hollywood, with producer David Bottrill. The track's complex polyrhythmic groove was captured with a standard but carefully placed microphone setup — Sennheiser MD421s on toms, Shure SM57 on the snare, AKG D112 on the kick, and Neumann overheads. Bottrill preserved natural drum room ambience and minimal gating, which gave the track its organic, live feel. Danny's ghost note-heavy technique is clearly audible in the recording.
 
 **Q: How does the Ænima drum setup differ from the Lateralus setup?**
 
@@ -111,7 +110,7 @@ A: The drum kit and pedal brand Danny used on Ænima aren't publicly documented,
 
 **Q: Where was Ænima recorded?**
 
-A: Ænima was recorded at Grandmaster Recording in Hollywood, Los Angeles (formerly known as Hollywood Sound Recorders). The sessions took place in 1996 with producer David Bottrill, who captured Danny Carey's drum kit with natural room ambience and minimal processing. The studio's room sound contributed significantly to the organic, powerful character of the album's drum sound.
+A: Ænima was recorded at Ocean Way Recording in Hollywood and The Hook in North Hollywood, and mixed at Larrabee Sound Studios. The album was produced by Tool and David Bottrill, who captured Danny Carey's drum kit with natural room ambience and minimal processing.
 
 ## Related Articles
 
@@ -130,4 +129,4 @@ A: Ænima was recorded at Grandmaster Recording in Hollywood, Los Angeles (forme
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

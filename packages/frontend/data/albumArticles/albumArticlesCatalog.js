@@ -2248,10 +2248,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 1996,
     "genre": "Progressive Metal / Alternative Metal",
     "title": "Ænima Drum Setup: Danny Carey's 1996 Tool Kit Breakdown",
-    "description": "Complete breakdown of Danny Carey's drum gear on Tool's Ænima (1996). Discover the Paiste 2002 cymbals, why the mid-90s drum kit brand isn't publicly documented, and how 'Forty Six & 2' was recorded at Grandmaster Recording in Los Angeles.",
+    "description": "Complete breakdown of Danny Carey's drum gear on Tool's Ænima (1996). Discover the Paiste 2002 cymbals, why the mid-90s drum kit brand isn't publicly documented, and how 'Forty Six & 2' was recorded with producer David Bottrill.",
     "ogImage": "/images/albums/aenima-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Zoo Entertainment / Volcano Records",
     "producer": "David Bottrill & Tool"

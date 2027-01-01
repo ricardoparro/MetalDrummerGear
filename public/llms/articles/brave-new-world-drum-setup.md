@@ -7,14 +7,14 @@
 **Band / Album:** Iron Maiden — *Brave New World* (2000)
 **Genre:** Heavy Metal / NWOBHM
 **Label:** EMI Records
-**Studio:** Barnyard Studios, Essex, UK
+**Studio:** Guillaume Tell, Paris, France
 **Producer:** Kevin Shirley / Steve Harris
 
 ## Overview
 
 Released on May 29, 2000, Brave New World is one of the most significant albums in Iron Maiden's history: it marked the return of vocalist Bruce Dickinson and guitarist Adrian Smith after years apart. Reaching number seven on the UK Albums Chart, it announced that Iron Maiden had not only survived the 1990s but returned stronger than ever.
 
-For Nicko McBrain, Brave New World represented a creative renaissance. The reunion of the classic Iron Maiden lineup — Bruce, Adrian, Dave Murray, Janick Gers, Steve Harris, and Nicko — brought renewed energy and ambition to the recording sessions at Barnyard Studios in Essex, England. Produced by Kevin Shirley and Steve Harris, the album blended Iron Maiden's classic NWOBHM gallop with ambitious progressive structures.
+For Nicko McBrain, Brave New World represented a creative renaissance. The reunion of the classic Iron Maiden lineup — Bruce, Adrian, Dave Murray, Janick Gers, Steve Harris, and Nicko — brought renewed energy and ambition to the recording sessions at Guillaume Tell in Paris, France. Produced by Kevin Shirley and Steve Harris, the album blended Iron Maiden's classic NWOBHM gallop with ambitious progressive structures.
 
 The opening track, 'The Wicker Man,' became an instant classic — and its intro gallop is one of Nicko McBrain's most recognizable drum moments in the 21st century. The combination of single-bass kick gallop, driving hi-hat patterns, and explosive fills demonstrated that Nicko's technique had lost none of its power across the 1990s.
 
@@ -39,7 +39,7 @@ The configuration expanded slightly compared to the 1980s albums: three rack tom
 
 The single 22-inch bass drum remained inviolable. Despite the pressures of modern metal production to adopt double bass, Nicko maintained his lifelong single-pedal commitment. On 'The Wicker Man,' the galloping bass drum pattern at the intro — one of his most recognizable moments — demonstrates what single-pedal technique can achieve at professional tempos.
 
-Kevin Shirley's production at Barnyard Studios captured the drums with a powerful, present quality distinct from the ambient warmth of the Martin Birch era. The Yamaha shells' birch/basswood construction provided tighter, more focused transients that suited Shirley's direct, punchy recording approach.
+Kevin Shirley's production captured the drums with a powerful, present quality distinct from the ambient warmth of the Martin Birch era. The Yamaha shells' birch/basswood construction provided tighter, more focused transients that suited Shirley's direct, punchy recording approach.
 
 ### The Crack of the Reunion
 
@@ -88,7 +88,7 @@ Brave New World fills the essential gap between Seventh Son of a Seventh Son and
 
 **Q: What drums does Nicko McBrain use on Brave New World?**
 
-A: Nicko McBrain recorded Brave New World (2000) on a Yamaha Recording Custom kit — his professional setup during the Iron Maiden reunion era. The configuration featured a single 22-inch bass drum, three rack toms (10, 12, and 13 inch), and two floor toms (16 and 18 inch). The birch/basswood shells delivered a punchy, focused tone suited to Kevin Shirley's powerful production approach at Barnyard Studios. For Nicko's complete gear history across his Iron Maiden career, see the [Nicko McBrain drummer profile](/drummer/nicko-mcbrain).
+A: Nicko McBrain recorded Brave New World (2000) on a Yamaha Recording Custom kit — his professional setup during the Iron Maiden reunion era. The configuration featured a single 22-inch bass drum, three rack toms (10, 12, and 13 inch), and two floor toms (16 and 18 inch). The birch/basswood shells delivered a punchy, focused tone suited to Kevin Shirley's powerful production approach. For Nicko's complete gear history across his Iron Maiden career, see the [Nicko McBrain drummer profile](/drummer/nicko-mcbrain).
 
 **Q: What is Nicko McBrain's technique on The Wicker Man?**
 
@@ -96,7 +96,7 @@ A: Nicko McBrain's technique on 'The Wicker Man' centres on Iron Maiden's signat
 
 **Q: Was Brave New World Iron Maiden's first album with Bruce Dickinson back?**
 
-A: Yes — Brave New World (2000) was the first Iron Maiden album featuring Bruce Dickinson since Fear of the Dark (1992). Dickinson departed Iron Maiden in 1993 and pursued a solo career before rejoining the band in 1999 alongside returning guitarist Adrian Smith. Brave New World was the reunion album, recorded at Barnyard Studios in Essex in late 1999 and early 2000. It reached number seven on the UK Albums Chart. The album is the most-searched Iron Maiden reunion record and forms the essential link between the classic 1980s catalog and the band's acclaimed 21st-century albums, including [Dance of Death (2003)](/articles/dance-of-death-drum-setup) and [The Final Frontier (2010)](/articles/final-frontier-drum-setup).
+A: Yes — Brave New World (2000) was the first Iron Maiden album featuring Bruce Dickinson since Fear of the Dark (1992). Dickinson departed Iron Maiden in 1993 and pursued a solo career before rejoining the band in 1999 alongside returning guitarist Adrian Smith. Brave New World was the reunion album, recorded at Guillaume Tell in Paris, finishing in April 2000. It reached number seven on the UK Albums Chart. The album is the most-searched Iron Maiden reunion record and forms the essential link between the classic 1980s catalog and the band's acclaimed 21st-century albums, including [Dance of Death (2003)](/articles/dance-of-death-drum-setup) and [The Final Frontier (2010)](/articles/final-frontier-drum-setup).
 
 **Q: How much did Nicko McBrain's Brave New World kit cost?**
 
@@ -119,4 +119,4 @@ A: Nicko McBrain's Yamaha Recording Custom kit in the Brave New World era would 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

@@ -7,12 +7,12 @@
 **Band / Album:** Gojira — *L'Enfant Sauvage* (2012)
 **Genre:** Progressive Death Metal
 **Label:** Roadrunner Records
-**Studio:** Silvercord Studio, Brooklyn, New York
-**Producer:** Joe Duplantier
+**Studio:** Spin Recording Studios, Long Island City, New York
+**Producer:** Joe Duplantier and Josh Wilbur
 
 ## Overview
 
-Released on June 26, 2012, "L'Enfant Sauvage" is the album that transformed Gojira from a cult metal band into a mainstream critical phenomenon. Signed to Roadrunner Records and recorded at Joe Duplantier's Silvercord Studio in Brooklyn, New York, this album arrived with the force of something genuinely new — progressive death metal played with the precision of a Swiss watch and the ferocity of a natural disaster.
+Released on June 26, 2012, "L'Enfant Sauvage" is the album that transformed Gojira from a cult metal band into a mainstream critical phenomenon. Signed to Roadrunner Records and recorded at Spin Recording Studios in Long Island City, New York, with co-producer Josh Wilbur, this album arrived with the force of something genuinely new — progressive death metal played with the precision of a Swiss watch and the ferocity of a natural disaster.
 
 At the core of this transformation was Mario Duplantier continuing to refine his longtime Tama and Zildjian setup. Building on the Starclassic Bubinga kit and Zildjian K Custom/A Custom cymbals established on "The Way of All Flesh," Mario dialed in the setup further for this record. The refinement was not cosmetic — it sharpened the tonal character of his playing, introducing a new depth and clarity that suited Gojira's expanding sonic ambitions.
 
@@ -41,7 +41,7 @@ Mario retained his signature dual bass drum configuration, using two separate 22
 
 The four-tom configuration — two rack toms and two floor toms — remained consistent with his previous albums. Mario's melodic tom approach, using the drums as pitched instruments rather than just fill-fodder, is central to Gojira's sound. The bubinga/birch shells respond with great evenness across the full tuning range, allowing his tribal patterns to sing.
 
-Recording at Silvercord Studio, Joe placed close mics on each drum with room mics capturing the Brooklyn space's character. The bubinga shells' natural warmth gave the drums presence in the mix without requiring significant EQ boost — a key advantage when competing with Gojira's dense, tuned-down guitar arrangements.
+The bubinga shells' natural warmth gave the drums presence in the mix without requiring significant EQ boost — a key advantage when competing with Gojira's dense, tuned-down guitar arrangements.
 
 ### The Strike of the Wild Child
 
@@ -51,7 +51,7 @@ The diagonal-grain maple shell produces a warmer, more musical tone than the ste
 
 The drum's tuning rods allow for finer, more consistent tension around the drum head. For a drummer like Mario who demands precise response across a wide dynamic range — from ghost notes in atmospheric passages to full-force rim shots in the heaviest moments — this tuning consistency is genuinely valuable.
 
-On the album's most aggressive tracks, like "Explosia" and the title track, the snare cuts through a mix of down-tuned 7-string guitars and Silvercord Studio's natural room sound. The maple shell's sustain adds body to longer hits without muddying the attack. In quieter passages like "The Wild Healer," the same drum responds to lighter touches with ghost notes that add texture without overpowering the arrangement.
+On the album's most aggressive tracks, like "Explosia" and the title track, the snare cuts through a mix of down-tuned 7-string guitars. The maple shell's sustain adds body to longer hits without muddying the attack. In quieter passages like "The Wild Healer," the same drum responds to lighter touches with ghost notes that add texture without overpowering the arrangement.
 
 ### Dark and Complex: The Zildjian K Custom Setup
 
@@ -87,7 +87,7 @@ For drummers who want to understand how Mario Duplantier became one of the defin
 
 ## Key Facts
 
-- Recorded at Silvercord Studio, Joe Duplantier's Brooklyn home studio
+- Recorded at Spin Recording Studios, Long Island City, New York, co-produced by Josh Wilbur
 - Mario's continued refinement of his long-running Tama/Zildjian setup
 - Guitar World cover story and mainstream breakthrough
 - Tama Starclassic Bubinga kit — dense, resonant shells carried from earlier albums
@@ -132,4 +132,4 @@ A: No. L'Enfant Sauvage did not receive a Grammy nomination. Gojira's first Gram
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

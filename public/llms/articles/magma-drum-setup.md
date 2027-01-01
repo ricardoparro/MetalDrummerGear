@@ -7,7 +7,7 @@
 **Band / Album:** Gojira — *Magma* (2016)
 **Genre:** Progressive Death Metal
 **Label:** Roadrunner Records
-**Studio:** Silver Cord Studio, Brooklyn, New York
+**Studio:** Silver Cord Studio, New York
 **Producer:** Joe Duplantier
 
 ## Overview
@@ -84,7 +84,7 @@ The [L'Enfant Sauvage drum setup](/articles/lenfant-sauvage-drum-setup) introduc
 
 ## Key Facts
 
-- Recorded at Silver Cord Studio, Joe Duplantier's Brooklyn home studio
+- Recorded at Silver Cord, the New York studio designed and owned by Joe Duplantier
 - Grammy nominated for Best Metal Performance (2017) for "Silvera"
 - Mario's continued refinement of his Tama Starclassic Bubinga / Zildjian setup
 - Highest-charting Gojira album: #11 US Billboard 200, #1 France
@@ -134,4 +134,4 @@ A: For Magma, Mario Duplantier played a full Zildjian K Custom/A Custom hybrid c
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

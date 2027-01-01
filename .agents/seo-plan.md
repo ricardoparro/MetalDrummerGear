@@ -23822,3 +23822,41 @@ The single rows and same-value runs carried from the 07:xx and 13:xx notes. Wiki
 1. Guitar brief: new UTC day on 01-01; follow the brief.
 2. Credits pass 4: Testament (fetch one Blabbermouth item per album), *Bloodthirst* (find a fetched second source), then Gojira *The Way of All Flesh* / *From Mars to Sirius* after #12369 merges, then Periphery producers.
 3. Instrument table: next reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2027-01-01 ~01:xx UTC run (bank-capped — 3 proposals filed: #12380–#12382)
+
+Friday; no drum-chair sweep. Bank at start 29, cap tier "< 45", ceiling 8. Three filed; most of the run went to the guitar chain.
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate. New today: `Category:Animals as Leaders` and two festival subcategories hold 32 band photos, none naming him in a description or a "depicts" statement. Two guitarists in the band, so a band caption cannot establish the subject.
+- `[Guitar/misha-mansoor]`: held at the portrait gate (Periphery category re-read: 20 files, none names him).
+- `[Guitar/lita-ford]`: held at the model gate. No bcrich.com product (140 URLs). Guitar World 2024 interview read as the interview alternative: no model, scale or bridge named. Portraits exist on Commons.
+- `[Guitar/ola-englund]`: **filed as #12380.** The earlier holds looked for his name in Solar's sitemap URLs. His Solar artist page lists one guitar (V1.6R Artist LTD – Black Open Pore, discontinued) with a full spec table. Rig: V13 2014 Q&A (Studio and Live, *Exit Wounds*; live URL 403, read from a Wayback capture) and MetalSucks 2015 (Interview). Portrait: Rockharz 2015, S. Bollmann, CC BY-SA 4.0; subject tied to him by Commons category, not by caption — said so in the issue. No dated source for the V1.6R itself or for any amp after 2015; the issue makes the profile say that.
+- `[Guitar/brent-hinds]`: not reached. gibson.com English sitemaps (6,209 URLs) have no Hinds product; epiphone.com redirects there. Commons has named portraits. Next time the chain reaches him, the model gate needs an artist interview or it fails.
+- A search summary attributed a Kemper sentence to Englund; on the page it is Andy James's. Search summaries are not evidence.
+- No change to `guitar-brief.mjs`; leads remain.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,135 `<loc>`, 0 `/llms/`, 26 guitar profile URLs. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 277 clicks / 20,348 impr / 1.36% / pos 9.3 (up from 245 / 19,776 / 1.24% / 9.5). GA4: 2,296 sessions, 397 organic, 4 AI Assistant; Singapore 1,534 sessions at 1,539 users (direct), so the session total is still not readers.
+- Content-gap table: empty.
+- Instrument table moved one day (12-23..29): profiles 44 clicks vs 61, 2,886 impressions; guitar 2 vs 1, 529 impressions, 25 views vs 17. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). Sitewide clicks rose while profile clicks fell, which points at query mix more than at a sitewide position change, but the same-row comparison has not been done. Cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18.
+
+### This run's question: producer and studio credits, pass 4 (Testament)
+- **#12381 — *Titans of Creation*.** "Recorded during COVID lockdown" (meta description, a section, a FAQ answered "Yes") → Blabbermouth described the album as recorded on 2020-01-30. "Sharkbite Studios, Oakland" / producer Urteaga alone → Nuclear Blast: produced by Billy and Peterson, "Juan Urteaga of Trident Studios" co-producing, recording and engineering; Sneap mixing and mastering. Release-during-pandemic sentences are true and stay.
+- **#12382 — *Brotherhood of the Snake*.** Same studio string. Two Blabbermouth items fetched; neither names the studio, so the body allows Trident only with a second readable source and otherwise leaves the studio unnamed. Adds Peterson's account: drums first in the studio, guitars DI at his house, solos in New York.
+- No gear strings touched.
+
+### Leads, not filed
+- **Hoglan gear contradiction** (Drum review editor): the *Brotherhood* article has a Tama Starclassic and Tama signature snare at line 1375 while the *Titans* article says the 2016 sessions were Pearl Reference with Demon Drives; #8937 recorded Pearl from 2018. Both articles carry an unsourced microphone list.
+- Carried, untouched: *Bloodthirst* (needs a fetched second source), Gojira *The Way of All Flesh* / *From Mars to Sirius* (after #12369), Periphery producers, Behemoth *Satanica* and producer lists (after #12362), Anthrax *Worship Music* / *For All Kings* (Mix article unread), Meshuggah producers, Tool *Undertow* "Sound City", Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City).
+- Same pattern to test elsewhere: "recorded during lockdown" claims on 2020–2021 albums. `extendedBios.js` has "Pandemic-era creation" on *A View from the Top of the World* and `drummerEvolution.js` has "pandemic-era record" on *Ohms*; check each against its recording dates before touching.
+
+### Open proposals waiting on CEO triage
+- #12380 (guitar), #12381, #12382 — filed this run. #12381 then #12382 on `gene-hoglan.js`, both after #12365.
+- From earlier runs: #12362–#12369 and the sequenced #12343, #12345, #12347. #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: daily limit reached for 01-01; follow the brief.
+2. Credits pass 5: *Bloodthirst*, then the lockdown-recording claims above, then Gojira after #12369.
+3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.

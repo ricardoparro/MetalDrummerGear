@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-31/late",
+  "window": "2027-01-01/early",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -262,13 +262,6 @@
       "status": "pending"
     },
     {
-      "id": "VsJWTwNWmd8",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
       "id": "yE6LzolfnZc",
       "slug": "mike-portnoy",
       "added": "2026-12-24",
@@ -276,22 +269,8 @@
       "status": "pending"
     },
     {
-      "id": "fF3g4C0LRj0",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
       "id": "uvxjRt-yvLQ",
       "slug": "mike-mangini",
-      "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
-      "id": "H7UlBm-iuP8",
-      "slug": null,
       "added": "2026-12-25",
       "checked": "2026-12-25",
       "status": "pending"
@@ -847,6 +826,27 @@
       "slug": null,
       "added": "2026-12-24",
       "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "VsJWTwNWmd8",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "fF3g4C0LRj0",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "H7UlBm-iuP8",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2027-01-01",
       "status": "pending"
     }
   ]

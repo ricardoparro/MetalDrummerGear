@@ -8319,10 +8319,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 1999,
     "genre": "Death Metal",
     "title": "Paul Mazurkiewicz's Drum Setup on Cannibal Corpse's Bloodthirst (1999)",
-    "description": "Complete drum gear breakdown for Cannibal Corpse's Bloodthirst (1999). Paul Mazurkiewicz's evolving Pearl setup, Colin Richardson's UK production at Skyclad Recording, George 'Corpsegrinder' Fisher's second CC album, and the record that established the Fisher-era sound.",
+    "description": "Complete drum gear breakdown for Cannibal Corpse's Bloodthirst (1999). Paul Mazurkiewicz's evolving Pearl setup, Colin Richardson's production at Village Productions in Tornillo, Texas, George 'Corpsegrinder' Fisher's third CC album, and the record that established the Fisher-era sound.",
     "ogImage": "/images/albums/bloodthirst-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Cannibal Corpse",
     "bands": [

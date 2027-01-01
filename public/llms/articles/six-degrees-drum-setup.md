@@ -16,7 +16,7 @@ Released on January 29, 2002, *Six Degrees of Inner Turbulence* is Dream Theater
 
 For Mike Portnoy, *Six Degrees* was a pivotal creative milestone in two distinct ways. Musically, the double album format demanded an unprecedented range of drumming approaches within a single recording — from the relentless, autobiographical intensity of "The Glass Prison" (the first entry in Portnoy's career-long AA suite) to the delicate, narrative-sensitive passages of the title suite's quieter movements. Personally, "The Glass Prison" marked the first time Portnoy addressed his alcoholism recovery through Dream Theater's music, setting the template for a multi-album autobiographical thread that would define his legacy.
 
-The album was recorded at BearTracks Studios in Suffern, New York — the same facility that had produced *Scenes from a Memory* three years earlier — with John Petrucci and Portnoy self-producing for the first time. The return to BearTracks gave the sessions a familiar acoustic environment, but everything around it had evolved. Portnoy's playing style had grown more aggressive since SFaM, and the expanded scope of a double album required him to sustain peak performance across two full discs worth of material.
+The album was recorded at BearTracks Studios in Suffern, New York — the same facility that had produced *Scenes from a Memory* three years earlier — with John Petrucci and Portnoy self-producing. The return to BearTracks gave the sessions a familiar acoustic environment, but everything around it had evolved. Portnoy's playing style had grown more aggressive since SFaM, and the expanded scope of a double album required him to sustain peak performance across two full discs worth of material.
 
 Disc 1 opens with "The Glass Prison" — 13 minutes of autobiographical intensity drawing on Portnoy's AA experience — and moves through "Blind Faith," "Misunderstood," "The Great Debate," and "Disappear." Disc 2 is dedicated entirely to the 42-minute *Six Degrees of Inner Turbulence* suite, eight movements tracing six lives affected by mental illness. The drumming across both discs required a player capable of serving both a metal album and a prog symphony in the same week.
 
@@ -85,7 +85,7 @@ For the album that preceded this, see the [Scenes from a Memory drum setup artic
 - Double album: Disc 1 (five tracks) and Disc 2 (42-minute title suite in eight movements)
 - Recorded at BearTracks Studios, Suffern NY — same facility as Scenes from a Memory
 - "The Glass Prison" opens Portnoy's career-long AA suite — autobiographical and personal
-- Self-produced for the first time by John Petrucci and Mike Portnoy
+- Produced by John Petrucci and Mike Portnoy
 - Tama Starclassic Maple platform continuing from the Scenes from a Memory era
 - Bridges the prog depth of SFaM and the heaviness of Train of Thought
 - Midnight blue sparkle finish differentiates this era from the cherry fade of Scenes from a Memory
@@ -136,4 +136,4 @@ A: The 42-minute Six Degrees of Inner Turbulence suite presents several distinct
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

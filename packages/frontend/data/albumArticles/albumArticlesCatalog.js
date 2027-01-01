@@ -6941,7 +6941,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Six Degrees of Inner Turbulence (2002). Discover the Tama Starclassic Maple kit, Sabian cymbals, DW pedals, and the polyrhythmic techniques behind the 42-minute title suite and 'The Glass Prison'.",
     "ogImage": "/images/albums/six-degrees-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Elektra Records",
     "producer": "John Petrucci & Mike Portnoy"
@@ -6965,7 +6965,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Octavarium (2005). Discover the Tama Starclassic Maple kit, Sabian AAX cymbals, and the technique behind the 24-minute title track — Portnoy's most ambitious studio performance.",
     "ogImage": "/images/albums/octavarium-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-31",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "John Petrucci & Mike Portnoy"
@@ -7013,7 +7013,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Black Clouds & Silver Linings (2009) — his final album before his departure. Discover the Tama Starclassic Bubinga kit, Sabian HHX Evolution cymbals, and the story behind 'A Rite of Passage'.",
     "ogImage": "/images/albums/black-clouds-and-silver-linings-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-31",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "John Petrucci & Mike Portnoy"

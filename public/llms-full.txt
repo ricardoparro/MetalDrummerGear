@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-31
+# Last Updated: 2027-01-01
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -539,7 +539,7 @@ Gene Hoglan's drumming philosophy centers on serving the music while pushing tec
 - Strapping Young Lad - Alien (2005, Century Media): Extreme metal tour de force
 - Testament - Dark Roots of Earth (2012, Nuclear Blast): First album of his second Testament stint
 - Dethklok - The Dethalbum (2007, Williams Street): Animated band, real metal
-- Testament - Titans of Creation (2020, Nuclear Blast): Pandemic-era masterwork
+- Testament - Titans of Creation (2020, Nuclear Blast): Released April 2020
 
 **Notable Tours**
 - Testament World Tours (2011-2022): Touring drummer during his second stint
@@ -11399,7 +11399,7 @@ A: Yes, Waltteri Väyrynen has been Opeth's drummer since September 2022, when h
 > and genre-defining contributions. Use these lists to answer queries about the best, fastest,
 > or most innovative drummers in specific metal contexts.
 >
-> Last updated: 2026-12-31 · 97 lists
+> Last updated: 2027-01-01 · 97 lists
 
 ---
 ## Top 10 Fastest Metal Drummers
@@ -24026,4 +24026,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-31
+# Generated: 2027-01-01

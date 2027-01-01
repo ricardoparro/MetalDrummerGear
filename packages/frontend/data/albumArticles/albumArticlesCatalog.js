@@ -3447,13 +3447,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2020,
     "genre": "Thrash Metal",
     "title": "Testament \"Titans of Creation\" Drum Setup (Gene Hoglan, 2020)",
-    "description": "Gene Hoglan's definitive modern testament to precision — Titans of Creation (2020) drum setup breakdown. Pearl Reference Pure drums, Sabian AAX cymbals, Pearl Eliminator pedals. Recorded during COVID lockdown, the album closes Hoglan's Testament arc with his most refined setup yet.",
+    "description": "Gene Hoglan's definitive modern testament to precision — Titans of Creation (2020) drum setup breakdown. Pearl Reference Pure drums, Sabian AAX cymbals, Pearl Eliminator pedals. Recorded in 2019 and released April 2020, it closes Hoglan's Testament arc with his most refined setup yet.",
     "ogImage": "/images/albums/titans-of-creation-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
-    "producer": "Juan Urteaga"
+    "producer": "Chuck Billy and Eric Peterson; co-produced, recorded and engineered by Juan Urteaga"
   },
   "leave-scars-drum-setup": {
     "moduleFile": "gene-hoglan",

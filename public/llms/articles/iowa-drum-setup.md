@@ -7,14 +7,14 @@
 **Band / Album:** Slipknot — *Iowa* (2001)
 **Genre:** Nu Metal / Death Metal
 **Label:** Roadrunner Records
-**Studio:** Sound City Studios, Los Angeles & Indigo Ranch, Malibu
+**Studio:** Sound City Studios, Los Angeles
 **Producer:** Ross Robinson
 
 ## Overview
 
 Released on August 28, 2001, Slipknot's "Iowa" is one of the most emotionally and physically demanding albums in metal history. At the center of this maelstrom was Joey Jordison, whose drumming reached superhuman levels of speed, precision, and intensity.
 
-Producer Ross Robinson pushed the band to their absolute limits at Sound City Studios and Indigo Ranch. Sessions were notorious for their intensity — band members recorded in extreme physical and mental states, and Joey's drum performances required extraordinary stamina and focus.
+Producer Ross Robinson pushed the band to their absolute limits at Sound City Studios in Los Angeles. Sessions were notorious for their intensity — band members recorded in extreme physical and mental states, and Joey's drum performances required extraordinary stamina and focus.
 
 The album was recorded primarily live, capturing the band's ferocious energy. Joey's playing on tracks like "Disasterpiece," "The Heretic Anthem," and "People = Shit" set new standards for extreme drumming. His blast beats, complex fills, and sustained intensity across the album's 67-minute runtime demonstrated why he was considered one of the greatest drummers of his generation.
 
@@ -75,7 +75,7 @@ Joey Jordison's work on Iowa ensures his place among metal's greatest drummers. 
 
 ## Key Facts
 
-- Recorded live at Sound City and Indigo Ranch with Ross Robinson
+- Recorded at Sound City Studios with Ross Robinson
 - Sessions pushed band members to physical and emotional extremes
 - Joey recorded drums for the entire 67-minute album with minimal overdubs
 - Considered one of the most technically demanding metal drum performances
@@ -117,4 +117,4 @@ A: Joey Jordison's Pearl Masterworks Custom setup for Iowa would have cost appro
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

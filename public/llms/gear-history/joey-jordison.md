@@ -42,7 +42,7 @@
 - **Original setup cost (2001):** ~$11,005
 - **Inflation-adjusted to 2026:** ~$20,355
 - **Collector value (2026):** Premium above inflation due to Joey's legacy
-- **Notable:** Iowa is widely regarded as Joey's peak performance. Recording sessions at Indigo Ranch Studios produced drum tracks that remain benchmark examples of extreme metal production.
+- **Notable:** Iowa is widely regarded as Joey's peak performance. Recording sessions at Sound City Studios produced drum tracks that remain benchmark examples of extreme metal production.
 
 ### Vol. 3: The Subliminal Verses Era (2004)
 

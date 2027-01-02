@@ -443,11 +443,11 @@ export const articles = {
     "year": 2001,
     "genre": "Nu Metal / Death Metal",
     "label": "Roadrunner Records",
-    "studio": "Sound City Studios, Los Angeles & Indigo Ranch, Malibu",
+    "studio": "Sound City Studios, Los Angeles",
     "producer": "Ross Robinson",
     "isAlbumArticle": true,
     "datePublished": "2026-03-08",
-    "dateModified": "2026-03-08",
+    "dateModified": "2027-01-02",
     "author": "MetalForge Editorial",
     "title": "Iowa Drum Setup: Joey Jordison's Gear Breakdown",
     "description": "Complete breakdown of Joey Jordison's legendary drum setup on Slipknot's Iowa. The most intense album of the nu-metal era, featuring some of the most demanding drumming ever recorded.",
@@ -461,9 +461,9 @@ export const articles = {
     "ogImage": "/images/albums/iowa-drums.webp",
     "intro": {
       "title": "The Most Intense Album Ever Recorded",
-      "content": "Released on August 28, 2001, Slipknot's \"Iowa\" is one of the most emotionally and physically demanding albums in metal history. At the center of this maelstrom was Joey Jordison, whose drumming reached superhuman levels of speed, precision, and intensity.\n\nProducer Ross Robinson pushed the band to their absolute limits at Sound City Studios and Indigo Ranch. Sessions were notorious for their intensity — band members recorded in extreme physical and mental states, and Joey's drum performances required extraordinary stamina and focus.\n\nThe album was recorded primarily live, capturing the band's ferocious energy. Joey's playing on tracks like \"Disasterpiece,\" \"The Heretic Anthem,\" and \"People = Shit\" set new standards for extreme drumming. His blast beats, complex fills, and sustained intensity across the album's 67-minute runtime demonstrated why he was considered one of the greatest drummers of his generation.\n\nThis article breaks down the gear Joey used to create this landmark recording and explores the techniques that made Iowa's drum sound so devastating.",
+      "content": "Released on August 28, 2001, Slipknot's \"Iowa\" is one of the most emotionally and physically demanding albums in metal history. At the center of this maelstrom was Joey Jordison, whose drumming reached superhuman levels of speed, precision, and intensity.\n\nProducer Ross Robinson pushed the band to their absolute limits at Sound City Studios in Los Angeles. Sessions were notorious for their intensity — band members recorded in extreme physical and mental states, and Joey's drum performances required extraordinary stamina and focus.\n\nThe album was recorded primarily live, capturing the band's ferocious energy. Joey's playing on tracks like \"Disasterpiece,\" \"The Heretic Anthem,\" and \"People = Shit\" set new standards for extreme drumming. His blast beats, complex fills, and sustained intensity across the album's 67-minute runtime demonstrated why he was considered one of the greatest drummers of his generation.\n\nThis article breaks down the gear Joey used to create this landmark recording and explores the techniques that made Iowa's drum sound so devastating.",
       "keyPoints": [
-        "Recorded live at Sound City and Indigo Ranch with Ross Robinson",
+        "Recorded at Sound City Studios with Ross Robinson",
         "Sessions pushed band members to physical and emotional extremes",
         "Joey recorded drums for the entire 67-minute album with minimal overdubs",
         "Considered one of the most technically demanding metal drum performances"
@@ -616,7 +616,7 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Ross Robinson's Extreme Methods",
-      "content": "Producer Ross Robinson was known for pushing bands to their emotional limits, and Iowa was the ultimate expression of this philosophy. The drum recording sessions were legendary for their intensity.\n\n**Recording Environment:**\nMost of Iowa's drums were recorded at Sound City Studios, legendary for its room sound (Nirvana's Nevermind was recorded there). The combination of Robinson's aggressive approach and Sound City's acoustic character created the album's massive sound.\n\n**Microphone Setup:**\n- Kick drums: AKG D112 inside, Subkick outside, plus triggers\n- Snare: Shure SM57 top, Shure SM81 bottom, plus trigger\n- Toms: Sennheiser MD421 on each, plus triggers\n- Hi-hat: AKG C451\n- Overheads: Neumann U87s\n- Room mics: Multiple positions for massive ambience\n- Triggers: Blended throughout for consistency\n\n**The Live Approach:**\nRobinson insisted on live takes, capturing the band playing together. Joey's performances were largely first or second takes — the intensity couldn't be sustained for endless overdubs.\n\n**Physical Demands:**\nRecording sessions were notoriously brutal. Band members recorded in extreme physical states, and Joey's stamina was tested repeatedly. The album was recorded in just 10 days, requiring sustained intensity.\n\n**Trigger Integration:**\nWhile triggers were used throughout, they were blended with natural drum sounds rather than replacing them. This gave the album its characteristic combination of machine-like precision and organic aggression.",
+      "content": "Producer Ross Robinson was known for pushing bands to their emotional limits, and Iowa was the ultimate expression of this philosophy. The drum recording sessions were legendary for their intensity.\n\n**Recording Environment:**\nMost of Iowa's drums were recorded at Sound City Studios, legendary for its room sound (Nirvana's Nevermind was recorded there). The combination of Robinson's aggressive approach and Sound City's acoustic character created the album's massive sound.\n\n**Microphone Setup:**\n- Kick drums: AKG D112 inside, Subkick outside, plus triggers\n- Snare: Shure SM57 top, Shure SM81 bottom, plus trigger\n- Toms: Sennheiser MD421 on each, plus triggers\n- Hi-hat: AKG C451\n- Overheads: Neumann U87s\n- Room mics: Multiple positions for massive ambience\n- Triggers: Blended throughout for consistency\n\n**The Live Approach:**\nRobinson insisted on live takes, capturing the band playing together. Joey's performances were largely first or second takes — the intensity couldn't be sustained for endless overdubs.\n\n**Physical Demands:**\nRecording sessions were notoriously brutal. Band members recorded in extreme physical states, and Joey's stamina was tested repeatedly. The sessions began at Sound City in January 2001 and lasted about two and a half months (Metal Hammer).\n\n**Trigger Integration:**\nWhile triggers were used throughout, they were blended with natural drum sounds rather than replacing them. This gave the album its characteristic combination of machine-like precision and organic aggression.",
       "keyTechniques": [
         "Live recording at legendary Sound City Studios",
         "Multiple room microphones for massive ambience",

@@ -23969,3 +23969,44 @@ Friday; no drum-chair sweep. Bank at start 23, cap tier "< 45", ceiling 8. Four 
 1. Guitar brief: follow the brief.
 2. Credits pass 8: Slayer and Metallica Grammy rows (find the artist page URLs by search, not by guessing ids), then *Terra Incognita* / *The Link* studios, then Periphery producers.
 3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position, and check indexing and the canonical on two losing profiles, before reading anything into the total.
+
+## 2027-01-02 ~01:xx UTC run (bank-capped — 3 proposals filed: #12428–#12430)
+
+Saturday; no drum-chair sweep. Bank at start 24, cap tier "< 45", ceiling 8. Three filed.
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate again (no Commons file, category or "depicts" statement; Wikidata Q48269665 has no image).
+- `[Guitar/misha-mansoor]`: held at the portrait gate (no "depicts" for Q6875463, no named file).
+- `[Guitar/lita-ford]`: held at the model gate (bcrich.com sitemaps have no Lita Ford URL; no new interview with model, scale and bridge).
+- `[Guitar/brent-hinds]`: **filed #12428.** Model from Epiphone's own page in a Wayback capture (2019-12-29) plus Guitar World 2016-06-27; four rig entries (Premier Guitar 2011 *The Hunter* studio, 2014 interview, 2014 Nashville rundown, Guitar World 2016); portrait Alfred Nitsch, CC BY-SA 4.0, Nova Rock 2017. He died 2025-08-20 (Premier Guitar 2025-08-21); the issue requires past tense, `ex-Mastodon`, `formerBand`, and a hold if the template forces present tense. Catalog would go 27 → 28.
+- `[Guitar/michael-amott]`: not reached. Dean's product sitemap lists three Amott models and Commons has a named category; no page opened.
+- Wikimedia's API rate-limited this runner after about ten calls in a minute; web.archive.org's index search was offline while single captures still loaded. Pace Commons calls (one batched `titles=` request works).
+- No change to `guitar-brief.mjs`. Reyes and Mansoor have now failed the same gate on consecutive days; unless a named photo appears they will keep costing the first two checks of each brief.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,135 `<loc>`, 0 `/llms/`, 26 guitar profile URLs (catalog has 27). `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 267 clicks / 20,449 impr / 1.31% / pos 9.3. GA4: 2,720 sessions, 406 organic, 4 AI Assistant; Singapore 1,906 sessions at 1,911 users, so the session total is still not readers.
+- Instrument table now 12-24..30: profiles 49 clicks vs 58 prior, 2,908 impressions; guitar 2 vs 1, 533 impressions. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1).
+- Indexing/canonical check owed from last run, done for three profiles with a crawler user agent: `/drummer/nicko-mcbrain`, `/drummer/eloy-casagrande`, `/drummer/chris-adler` each return 200, a page-specific title and description, a self-canonical, no robots meta, one table and three JSON-LD blocks. A browser user agent gets the generic shell title, as designed. Nothing here explains the drop; URL Inspection was not available to this run, so "indexed" is not confirmed, only "servable and self-canonical". Cause not established; nothing filed from the alert.
+- Content-gap table: one row, on `/drummer/nicko-mcbrain` (59 impressions, 1.69% CTR, position 8.5; the per-page row is 52 impressions, 1 click, position 10.3). **Not filed.** At position 9–10 that CTR is not clearly a snippet problem, the row is one click from clearing 2%, and the page's description was rewritten on 12-26 (#12131/#12142), so this week mixes two snippets. Re-read after 01-04; if it is still under 2% at a similar position with a full week on the new description, propose one description variant that leads with the kit answer.
+
+### This run's question: Grammy claims, pass 8 (Slayer and Metallica against Grammy.com artist pages)
+- **#12429 — Lombardo profile records.** `api/drummers/index.js` 518 "Christ Illusion won a Grammy", `drummerEvolution.js` 2511, `extendedBios.js` 457/489 and four mirrors → Grammy.com Slayer page: two wins, both songs — "Eyes Of The Insane" (49th) and "Final Six" (50th); Blabbermouth 2008-02-10 ties "Final Six" to the 2007 limited edition. "Final Six" was nowhere on the site.
+- **#12430 — *Christ Illusion* article and most-decorated list.** "Grammy-winning thrash album", the FAQ answer, `top10Lists.js` 806 and 816. Line 816 also still says Tool won for "Fear Inoculum" (2021); #12419 fixed line 805 only. Sequenced after #12419.
+- Both issues forbid saying Lombardo personally won or that he played on "Final Six": no source read names the drummer on that track.
+- Metallica: Grammy.com says nine wins from 22 nominations, first win 1990, seven Best Metal Performance wins. The list's "nine wins … starting with 'One' in 1990" is correct; left.
+- No gear strings touched.
+
+### Leads, not filed
+- `public/llms/signature-gear/dave-lombardo-promark-2bx-signature.md` line 37 "Grammy-winning performance during the 2Bx era": source module not traced; #12429 asks Roadie to find it.
+- For the Gear History Editor (Hinds, after #12428 ships): Premier Guitar titles seen but not opened — "Catharsis and Redemption" (2017), the Orange Brent Hinds Terror pieces (2018), the 2009 Val Air Ballroom rundown, the Woodrite "Dirty B" item.
+- Carried, untouched: *Terra Incognita* / *The Link* studios, Periphery producers, Behemoth *Satanica* and producer lists, Anthrax *Worship Music* / *For All Kings*, Meshuggah *Nothing* / *Koloss* / *obZen* producers, Tool *Undertow* "Sound City", Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City, *Vol. 4* "first self-produced"). Drum review editor leads from 01-01 unchanged.
+
+### Open proposals waiting on CEO triage
+- #12428 (guitar), #12429, #12430 — filed this run. #12429 shares `extendedBios.js` with #12418/#12420/#12421 (different blocks); #12430 follows #12419 on `top10Lists.js`.
+- From earlier runs: #12418–#12421 (#12419 already `ai-fix`), #12407, #12404 (editor's). #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: follow the brief (paused for the rest of 01-02 UTC).
+2. Credits pass 9: *Terra Incognita* / *The Link* studios (needs a fetched source first), then Periphery producers.
+3. After 01-04: re-read the Nicko McBrain gap row and the instrument table; compare the same name-plus-kit rows for position before reading anything into the total.

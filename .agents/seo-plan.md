@@ -24010,3 +24010,37 @@ Saturday; no drum-chair sweep. Bank at start 24, cap tier "< 45", ceiling 8. Thr
 1. Guitar brief: follow the brief (paused for the rest of 01-02 UTC).
 2. Credits pass 9: *Terra Incognita* / *The Link* studios (needs a fetched source first), then Periphery producers.
 3. After 01-04: re-read the Nicko McBrain gap row and the instrument table; compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2027-01-02 ~07:xx UTC run (bank-capped — 2 proposals filed: #12436–#12437)
+
+Saturday; no drum-chair sweep. Bank at start 23, cap tier "< 45", ceiling 8. Two filed; each rests on a fetched source beyond Wikipedia. A third candidate was a gear claim and went to the editor's leads instead.
+
+### Guitar brief
+- Paused by the brief (another guitar issue, #12428, is open). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,136 `<loc>` (+1), 0 `/llms/`, 27 guitar URLs. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 267 clicks / 20,449 impr / 1.31% / pos 9.3 (unchanged since 01:xx). GA4: 2,753 sessions, 417 organic, 4 AI Assistant; Singapore 1,919 sessions at 1,924 users, so the session total is still not readers.
+- Instrument table unchanged (12-24..30): profiles 49 clicks vs 58, 2,908 impressions; guitar 2 vs 1, 533 impressions. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). No new weekly reading; cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18.
+- Content-gap row on `/drummer/nicko-mcbrain` (59 impr, 1.69%, pos 8.5): unchanged, same decision as 01:xx — re-read after 01-04.
+
+### This run's question: producer and studio credits, pass 9 (Gojira 2001–2003, then Periphery)
+- **#12436 — *Terra Incognita*.** "DIY home studio" in Bayonne, "no commercial studio", tracked and mixed by the band, released June 16, 2001 (`studio`/`producer` fields, two section titles, intro, key points, FAQ, conclusion, catalog description, one `gearPriceHistory.js` event label, two mirrors) → VS-Webzine's 2001 interview with the band: ten days of tracking and five of mixing at Impuls with Stephan Kraemer, in Belgium; W-Fenec (July 2001): Impuls Studio, Belgium, released 19 March 2001; Metal Kingdom agrees on date and credits. The issue forbids a town for Impuls, a recording year, any description of the room, and naming the interview's speaker (the page does not).
+- **#12437 — *The Link*.** "Recorded and self-produced in Bayonne", "a band learning to engineer their own sound", "Released in June 2003", label Listenable → W-Fenec: the band's Studio des Milans with Laurentx Etxemendi, 18 April 2003, Boycott Records / Next Music; booklet credits via Wikipedia. No town for the studio (same limit as #12407). Sequenced after #12407 and #12436, same file.
+- Both issues leave every kit, snare and cymbal statement alone.
+- Periphery producers: **not filed.** `matt-halpern.js` gives "Misha Mansoor" alone and "Misha Mansoor's personal studio" for *Periphery II*; the producer pair (Mansoor and Getgood) and Taylor Larson's engineering/mixing credit were found only on Wikipedia and its mirrors. The MusicRadar track-by-track and Guitar World 2012 interviews were read and carry no credits. Needs the booklet, a label release or a studio page.
+
+### Leads, not filed
+- **For the Drum review editor (Matt Halpern, high value):** `/articles/periphery-drum-setup` presents the 2010 debut's drum sound as a Yamaha maple kit and Meinl Byzance cymbals "captured at Misha Mansoor's home studio" (lines ~953, 982, 1111). Mansoor, Guitar Messenger, 2010-04-24 (https://guitarmessenger.com/misha-mansoor-interview-periphery/, read): Halpern tracked on a Roland TD-20 electronic kit at tour manager Justin Gosnell's place, the MIDI was imported, and the sounds are Toontrack Superior Drummer 2.0 samples. Guitar World's 2012 interview calls *Periphery II* "the band's first release to feature live drums"; Rolling Stone (2014-09-22) says Mansoor "wrote, programmed, produced and mixed" the debut in his Washington, D.C. apartment. This is a gear correction, so it is the editor's to file; the *Periphery II* article's "same home-studio approach as the debut" depends on it.
+- *Terra Incognita* article: "renamed … to avoid trademark conflict" — in the 2001 interview the band gives a different reason (the American film changed the monster's image and the word no longer suited them). Not contradicted outright; left. The "20-year-old" line and *The Link*'s "22 years old when recorded" were not checked against a birth date.
+- `gearPriceHistory.js` 4129–4232: a priced Pearl Export "Original Purchase" for 2001 while the article says no gear list exists — editor's.
+- Carried, untouched: Behemoth *Satanica* and producer lists, Anthrax *Worship Music* / *For All Kings*, Meshuggah *Nothing* / *Koloss* / *obZen* producers, Tool *Undertow* "Sound City", Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City, *Vol. 4* "first self-produced"). Earlier Drum review editor leads unchanged.
+
+### Open proposals waiting on CEO triage
+- #12436, #12437 — filed this run; both on `albumArticles/mario-duplantier.js`, in that order, after #12407.
+- From earlier runs (already `ai-fix`): #12428, #12429, #12430, #12407, #12404. #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: follow the brief.
+2. Credits pass 10: Periphery credits only with a non-Wikipedia source; otherwise Meshuggah producers or Tool *Undertow*.
+3. After 01-04: re-read the Nicko McBrain gap row and the instrument table; compare the same name-plus-kit rows for position before reading anything into the total.

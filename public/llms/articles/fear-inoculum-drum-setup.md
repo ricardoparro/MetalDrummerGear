@@ -12,7 +12,7 @@
 
 ## Overview
 
-On August 30, 2019, Tool released "Fear Inoculum" — their first album in 13 years. The wait was worth it. Debuting at #1 on the Billboard 200 and winning the Grammy for Best Metal Performance, the album showcased Danny Carey at the absolute peak of his powers.
+On August 30, 2019, Tool released "Fear Inoculum" — their first album in 13 years. The wait was worth it. Debuting at #1 on the Billboard 200, with its song "7empest" winning Best Metal Performance at the 62nd Grammy Awards (2020), the album showcased Danny Carey at the absolute peak of his powers.
 
 The extended absence wasn't due to creative drought. Legal battles with their former label consumed years, while the band meticulously crafted an album that would justify the extraordinary anticipation. For Danny Carey, this meant pushing his already-legendary drumming into new territory — longer form compositions, more intricate polyrhythms, and deeper integration of electronic elements.
 
@@ -85,7 +85,7 @@ Forty years behind the kit, and Danny's still got more to say. That's the real l
 
 ## Key Facts
 
-- First Tool album in 13 years — won Grammy for Best Metal Performance
+- First Tool album in 13 years — "7empest" won Grammy for Best Metal Performance
 - Self-produced; recorded at Henson, United Recording and The Loft in Los Angeles (March 2018 – January 2019)
 - Features extensive Mandala pad integration alongside acoustic drums
 - The "Pneuma" drum cam became one of the most-watched drum videos ever
@@ -126,4 +126,4 @@ A: A Sonor SQ2 Heavy Beech kit configured to Carey's Fear Inoculum specification
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

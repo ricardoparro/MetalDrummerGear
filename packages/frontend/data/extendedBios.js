@@ -1118,14 +1118,14 @@ Standing at 6'5" (196 cm), Carey is an imposing presence behind his massive Sono
         items: [
           { year: '1990', event: 'Formed Tool in Los Angeles with Maynard James Keenan, Adam Jones, and Paul D\'Amour' },
           { year: '1993', event: 'Released debut album "Undertow," establishing Tool\'s unique sound' },
-          { year: '1996', event: 'Released "Ænima," winning Grammy for "Ænima" (Best Metal Performance)' },
+          { year: '1996', event: 'Released "Ænima"; its song "Ænema" won Best Metal Performance at the 40th Grammy Awards (1998)' },
           { year: '2001', event: 'Released "Lateralus," considered a progressive metal masterpiece' },
           { year: '2002', event: 'Won Grammy for "Schism" (Best Metal Performance)' },
           { year: '2006', event: 'Released "10,000 Days," debuting at #1 on Billboard' },
-          { year: '2007', event: 'Won Grammy for "Vicarious" (Best Recording Package)' },
+          { year: '2007', event: '"10,000 Days" won Best Recording Package at the 49th Grammy Awards, credited to Adam Jones as art director; "Vicarious" was nominated for Best Hard Rock Performance' },
           { year: '2016', event: 'Inducted into Modern Drummer Hall of Fame' },
           { year: '2019', event: 'Released "Fear Inoculum" after 13-year wait, debuting at #1' },
-          { year: '2020', event: 'Won Grammy for "Fear Inoculum" (Best Metal Performance)' }
+          { year: '2020', event: 'Won Grammy for "7empest" (Best Metal Performance, 62nd Grammy Awards)' }
         ]
       },
       styleAndInfluences: {

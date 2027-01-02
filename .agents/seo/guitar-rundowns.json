@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2027-01-02/daily",
+  "window": "2027-01-02/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -241,29 +241,8 @@
       "status": "pending"
     },
     {
-      "id": "d4HBCeUqKlg",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
-      "id": "Pu6YVrgXRvw",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
       "id": "VDaEy1G-tag",
       "slug": "kiko-loureiro",
-      "added": "2026-12-26",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
-      "id": "pXJ3Lnu6oDU",
-      "slug": null,
       "added": "2026-12-26",
       "checked": "2026-12-26",
       "status": "pending"
@@ -846,6 +825,34 @@
       "id": "wqtk-rnL8Ho",
       "slug": null,
       "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "FlS6cJyjvCg",
+      "slug": null,
+      "added": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "d4HBCeUqKlg",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "Pu6YVrgXRvw",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "pXJ3Lnu6oDU",
+      "slug": null,
+      "added": "2026-12-26",
       "checked": "2027-01-02",
       "status": "pending"
     }

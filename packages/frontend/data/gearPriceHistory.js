@@ -4229,7 +4229,7 @@ export const GEAR_PRICE_HISTORY = {
     },
 
     priceEvolution: [
-      { year: 2001, price: 2828, label: 'Original Purchase', event: 'Terra Incognita recording — Bayonne DIY dual-kick setup' },
+      { year: 2001, price: 2828, label: 'Original Purchase', event: 'Terra Incognita recording' },
       { year: 2010, price: 9000, label: 'The Way of All Flesh era', event: 'Signed with Tama drums and switched to Zildjian cymbals during The Way of All Flesh touring cycle' },
       { year: 2021, price: 18000, label: 'Fortitude era', event: 'Switch to Tama Starclassic Bubinga kit; Tama Mario Duplantier signature sticks launched' },
       { year: 2026, price: 5231, label: 'Current adjusted', event: 'Inflation-adjusted value of original 2001 setup' },

@@ -7,7 +7,7 @@
 **Band / Album:** Gojira — *The Way of All Flesh* (2008)
 **Genre:** Progressive Death Metal
 **Label:** Prosthetic Records
-**Studio:** Undercity Recordings, Los Angeles (drums) / Studio des Milans, France
+**Studio:** Los Angeles (drums, with Logan Mader) / the band's own studio in France
 **Producer:** Joe Duplantier
 
 ## Overview

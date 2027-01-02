@@ -34,7 +34,7 @@ Nearly four decades after "Reign in Blood," the Promark Dave Lombardo Signature 
 
 - *Reign in Blood* — Slayer (1986): The album that made a heavier, more durable stick necessary
 - *Seasons in the Abyss* — Slayer (1990): Extreme tempos sustained across a full album
-- *Christ Illusion* — Slayer (2006): Grammy-winning performance during the 2Bx era
+- *Christ Illusion* — Slayer (2006): Two of its tracks won Slayer Best Metal Performance Grammys (2007, 2008)
 
 ## FAQ
 
@@ -59,4 +59,4 @@ No. His stick choice evolved with the demands of the music: an undocumented bran
 
 ---
 
-*Last updated: 2026-12-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

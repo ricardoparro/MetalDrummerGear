@@ -65,7 +65,7 @@ The most influential era of Dave Lombardo's career — and arguably the most inf
 **Albums:** Christ Illusion (2006), World Painted Blood (2009)
 **Tours:** Unholy Alliance Tour
 
-After leaving and returning to Slayer, Dave settled into the long-running Tama and Paiste setup that carried through the reunion years. Roland kick triggers were added for stadium-level sound consistency. The Christ Illusion album (2006) won a Grammy Award for Best Metal Performance.
+After leaving and returning to Slayer, Dave settled into the long-running Tama and Paiste setup that carried through the reunion years. Roland kick triggers were added for stadium-level sound consistency. Two tracks from Christ Illusion (2006) won Slayer the Grammy for Best Metal Performance: "Eyes of the Insane" at the 49th Grammy Awards (February 2007) and "Final Six", from the 2007 limited edition, at the 50th (February 2008).
 
 - **Drums:** Tama Starclassic Walnut/Birch — walnut/birch shells: 24" kick, 10"/12"/14"/16" toms *(switch — switched to Tama for the reunion era)*
 - **Snare:** Tama S.L.P. 14"×6.5" G-Maple *(switch — Tama snare paired with the new kit)*
@@ -80,7 +80,7 @@ After leaving and returning to Slayer, Dave settled into the long-running Tama a
 - Switched to Tama drum endorsement
 - Promark signature stick partnership begins
 - Returned to Slayer (2001)
-- Christ Illusion (2006) wins Grammy for Best Metal Performance
+- Slayer's "Eyes of the Insane" (2007) and "Final Six" (2008) win Best Metal Performance Grammys
 
 ---
 

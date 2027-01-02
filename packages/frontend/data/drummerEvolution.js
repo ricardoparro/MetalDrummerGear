@@ -2508,7 +2508,7 @@ export const DRUMMER_EVOLUTION = {
           'Switched to Tama drum endorsement',
           'Promark signature stick partnership begins',
           'Returned to Slayer (2001)',
-          'Christ Illusion Grammy win',
+          'Slayer\'s "Eyes of the Insane" (2007) and "Final Six" (2008) win Best Metal Performance Grammys',
         ],
 
         videos: [],

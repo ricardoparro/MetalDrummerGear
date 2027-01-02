@@ -6,7 +6,7 @@ country: "Cuba/USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/dave-lombardo"
 source: "https://metalforge.io"
-last_updated: "2026-12-30"
+last_updated: "2027-01-02"
 ---
 
 # Dave Lombardo — Drum Kit & Gear Setup
@@ -52,7 +52,8 @@ His work on landmark albums such as "Reign in Blood," "South of Heaven," and "Se
 - **1992** — First departure from Slayer due to financial disputes
 - **1998** — Joined Mike Patton's Fantômas, exploring avant-garde metal
 - **2001** — Rejoined Slayer, succeeding Paul Bostaph
-- **2006** — Released "Christ Illusion" with Slayer, his first studio album back with the band, winning Grammy for Best Metal Performance
+- **2006** — Released "Christ Illusion" with Slayer, his first studio album back with the band; its track "Eyes of the Insane" won Slayer the Grammy for Best Metal Performance at the 49th Grammy Awards in February 2007
+- **2008** — Slayer won a second Best Metal Performance Grammy, for "Final Six" from the 2007 limited edition of "Christ Illusion," at the 50th Grammy Awards in February 2008
 - **2013** — Second departure from Slayer
 - **2017** — Formed Dead Cross with Mike Patton; joined Mr. Bungle reunion
 - **2019** — Recorded "The Raging Wrath of the Easter Bunny Demo" with Mr. Bungle
@@ -84,7 +85,7 @@ Dave Lombardo's drumming style is characterized by incredible speed, precise dou
 - **Slayer - South of Heaven** (1988, Def American) — Showed dynamic range
 - **Slayer - Seasons in the Abyss** (1990, Def American) — Commercial breakthrough
 - **Fantômas - Fantômas** (1999, Ipecac) — Avant-garde exploration
-- **Slayer - Christ Illusion** (2006, American) — Grammy winner
+- **Slayer - Christ Illusion** (2006, American) — Two tracks won Best Metal Performance Grammys
 - **Dead Cross - Dead Cross** (2017, Ipecac) — Hardcore punk project
 - **Mr. Bungle - The Raging Wrath...** (2020, Ipecac) — Thrash metal reunion
 
@@ -258,4 +259,4 @@ Dated brand-endorsement timeline: [Dave Lombardo's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

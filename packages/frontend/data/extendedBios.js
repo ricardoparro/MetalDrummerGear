@@ -454,7 +454,8 @@ His work on landmark albums such as "Reign in Blood," "South of Heaven," and "Se
           { year: '1992', event: 'First departure from Slayer due to financial disputes' },
           { year: '1998', event: 'Joined Mike Patton\'s Fantômas, exploring avant-garde metal' },
           { year: '2001', event: 'Rejoined Slayer, succeeding Paul Bostaph' },
-          { year: '2006', event: 'Released "Christ Illusion" with Slayer, his first studio album back with the band, winning Grammy for Best Metal Performance' },
+          { year: '2006', event: 'Released "Christ Illusion" with Slayer, his first studio album back with the band; its track "Eyes of the Insane" won Slayer the Grammy for Best Metal Performance at the 49th Grammy Awards in February 2007' },
+          { year: '2008', event: 'Slayer won a second Best Metal Performance Grammy, for "Final Six" from the 2007 limited edition of "Christ Illusion," at the 50th Grammy Awards in February 2008' },
           { year: '2013', event: 'Second departure from Slayer' },
           { year: '2017', event: 'Formed Dead Cross with Mike Patton; joined Mr. Bungle reunion' },
           { year: '2019', event: 'Recorded "The Raging Wrath of the Easter Bunny Demo" with Mr. Bungle' }
@@ -486,7 +487,7 @@ His work on landmark albums such as "Reign in Blood," "South of Heaven," and "Se
           { name: 'Slayer - South of Heaven', year: 1988, label: 'Def American', note: 'Showed dynamic range' },
           { name: 'Slayer - Seasons in the Abyss', year: 1990, label: 'Def American', note: 'Commercial breakthrough' },
           { name: 'Fantômas - Fantômas', year: 1999, label: 'Ipecac', note: 'Avant-garde exploration' },
-          { name: 'Slayer - Christ Illusion', year: 2006, label: 'American', note: 'Grammy winner' },
+          { name: 'Slayer - Christ Illusion', year: 2006, label: 'American', note: 'Two tracks won Best Metal Performance Grammys' },
           { name: 'Dead Cross - Dead Cross', year: 2017, label: 'Ipecac', note: 'Hardcore punk project' },
           { name: 'Mr. Bungle - The Raging Wrath...', year: 2020, label: 'Ipecac', note: 'Thrash metal reunion' }
         ],

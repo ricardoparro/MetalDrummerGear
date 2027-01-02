@@ -13,7 +13,7 @@
 
 ## Summary
 
-Tool, formed in 1990 in Los Angeles, is one of the most influential progressive metal bands, known for complex polyrhythmic compositions, unusual time signatures, visual artistry, and philosophical lyrics. With four Grammy wins and five studio albums (including the 13-year-awaited Fear Inoculum), Tool has redefined the boundaries of heavy music.
+Tool, formed in 1990 in Los Angeles, is one of the most influential progressive metal bands, known for complex polyrhythmic compositions, unusual time signatures, visual artistry, and philosophical lyrics. With three Grammy wins for Best Metal Performance and five studio albums (including the 13-year-awaited Fear Inoculum), Tool has redefined the boundaries of heavy music.
 
 ## Drummer History
 
@@ -40,8 +40,8 @@ Tool, formed in 1990 in Los Angeles, is one of the most influential progressive 
 | Undertow | 1993 | Danny Carey |  |
 | Ænima | 1996 | Danny Carey | Grammy: Best Metal Performance |
 | Lateralus | 2001 | Danny Carey | Grammy: Best Metal Performance (Schism) |
-| 10,000 Days | 2006 | Danny Carey | Grammy: Best Recording Package |
-| Fear Inoculum | 2019 | Danny Carey | Grammy: Best Metal Performance |
+| 10,000 Days | 2006 | Danny Carey | Grammy: Best Recording Package (Adam Jones, art director) |
+| Fear Inoculum | 2019 | Danny Carey | "7empest" won Grammy: Best Metal Performance |
 
 ## Related Bands
 
@@ -56,7 +56,7 @@ A: Danny Carey has been Tool's drummer since the band's founding in 1990 and is 
 A: Tool's gap between 10,000 Days (2006) and Fear Inoculum (2019) was due to legal battles with their record label and the band's meticulous creative process.
 
 **Q: How many Grammys has Tool won?**
-A: Tool has won four Grammy Awards for Best Metal Performance: Ænima (1998), Schism (2002), 10,000 Days (2006 - packaging), and Fear Inoculum (2020).
+A: Tool has won three Grammy Awards, all for Best Metal Performance: "Ænema" (1998), "Schism" (2002) and "7empest" (2020). The packaging of 10,000 Days also won Best Recording Package in 2007, an award credited to guitarist Adam Jones as art director.
 
 **Q: What drums does Danny Carey play?**
 A: Danny Carey plays Sonor SQ2 Heavy Beech drums with Paiste cymbals, Mandala electronic pads, and his signature bronze snare drum.
@@ -85,4 +85,4 @@ A: Five: Undertow (1993), AEnima (1996), Lateralus (2001), 10,000 Days (2006), a
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-11-13 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

@@ -3,7 +3,7 @@
 > Structured reference for metal bands, their drummer history, discography, and gear.
 > Optimised for AI crawlers answering "who drums for <band>" queries.
 >
-> Last updated: 2026-12-28 · 47 bands
+> Last updated: 2027-01-02 · 47 bands
 
 ---
 ## Amon Amarth
@@ -1145,7 +1145,7 @@ Testament, formed in 1983 in Berkeley, California, is one of the most enduring b
 
 **Genre:** Progressive Metal, Alternative Metal, Art Rock · **Status:** Active · **Formed:** 1990 · **Origin:** Los Angeles, California, USA
 
-Tool, formed in 1990 in Los Angeles, is one of the most influential progressive metal bands, known for complex polyrhythmic compositions, unusual time signatures, visual artistry, and philosophical lyrics. With four Grammy wins and five studio albums (including the 13-year-awaited Fear Inoculum), Tool has redefined the boundaries of heavy music.
+Tool, formed in 1990 in Los Angeles, is one of the most influential progressive metal bands, known for complex polyrhythmic compositions, unusual time signatures, visual artistry, and philosophical lyrics. With three Grammy wins for Best Metal Performance and five studio albums (including the 13-year-awaited Fear Inoculum), Tool has redefined the boundaries of heavy music.
 
 **Drummer history:**
 - Danny Carey — 1990-present (Founding member, only drummer in band history)
@@ -1155,7 +1155,7 @@ Tool, formed in 1990 in Los Angeles, is one of the most influential progressive 
 **FAQ:**
 - **Who is the drummer for Tool?** Danny Carey has been Tool's drummer since the band's founding in 1990 and is the only drummer in the band's history, having recorded all five studio albums.
 - **Why did Tool take 13 years between albums?** Tool's gap between 10,000 Days (2006) and Fear Inoculum (2019) was due to legal battles with their record label and the band's meticulous creative process.
-- **How many Grammys has Tool won?** Tool has won four Grammy Awards for Best Metal Performance: Ænima (1998), Schism (2002), 10,000 Days (2006 - packaging), and Fear Inoculum (2020).
+- **How many Grammys has Tool won?** Tool has won three Grammy Awards, all for Best Metal Performance: "Ænema" (1998), "Schism" (2002) and "7empest" (2020). The packaging of 10,000 Days also won Best Recording Package in 2007, an award credited to guitarist Adam Jones as art director.
 - **What drums does Danny Carey play?** Danny Carey plays Sonor SQ2 Heavy Beech drums with Paiste cymbals, Mandala electronic pads, and his signature bronze snare drum.
 - **What time signature does Tool use?** Tool frequently uses complex and unusual time signatures like 7/8, 5/4, 11/8, and polyrhythms. Songs like 'Schism' famously shift between multiple time signatures.
 - **Is Danny Carey in the Modern Drummer Hall of Fame?** Yes, Danny Carey was inducted into the Modern Drummer Hall of Fame in 2016.

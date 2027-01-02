@@ -12063,9 +12063,12 @@ export const DRUMMER_EVOLUTION = {
         years: '1997–1999',
         startYear: 1997,
         endYear: 1999,
-        description: 'Raatikainen co-founded what became Children of Bodom (originally Inearthed) with Alexi Laiho in 1993, and the band\'s 1997 debut "Something Wild" established the neoclassical speed metal meets death metal template. "Hatebreeder" (1999) brought international recognition, blending keyboard-driven neoclassical melodies with death metal aggression. His double-bass work on tracks like "Children of Bodom" and "Warheart" set the technical template the band would refine for the next two decades.',
+        description: 'Raatikainen co-founded what became Children of Bodom (originally Inearthed) with Alexi Laiho in 1993, and the band\'s 1997 debut "Something Wild" established the neoclassical speed metal meets death metal template. "Hatebreeder" (1999) brought international recognition, blending keyboard-driven neoclassical melodies with death metal aggression. His double-bass work on tracks like "Children of Bodom" and "Warheart" set the technical template the band would refine for the next two decades. On the studio side, engineer Anssi Kippo writes on his Astia-studio blog that "Hatebreeder" was recorded at Astia-studio on five Adat machines (40 tracks on S-VHS tape), with the session starting on December 4th 1998. In a 2021 reply under that article, Kippo says he captured Raatikainen\'s drums as naturally as possible, that Mikko Karmila mixed the album and used samples, and that recording to Adat tape meant there was no editing. Kippo\'s account names no drum, cymbal or hardware brand for the session.',
         albums: ['Something Wild (1997)', 'Hatebreeder (1999)'],
         tours: ['Early Children of Bodom European club tours 1997–1999'],
+        evidence: [
+          { label: 'Astia-studio · Anssi Kippo on recording Children of Bodom’s Hatebreeder (studio blog article and his 2021 comment reply)', url: 'https://astiastudio.fi/5-interesting-facts-that-you-havent-heard-before-about-children-of-bodoms-hatebreeder-album/' },
+        ],
         image: null,
 
         gear: {
@@ -12117,6 +12120,7 @@ export const DRUMMER_EVOLUTION = {
           'Co-founded Inearthed (later Children of Bodom) with Alexi Laiho in 1993',
           '"Something Wild" (1997) — debut album establishing the band\'s sound',
           '"Hatebreeder" (1999) brought international recognition',
+          '"Hatebreeder" studio session (from December 4th 1998): per engineer Anssi Kippo, tracked to five Adat machines with no editing; Mikko Karmila used samples in the mix',
           'Developing Pearl drums and Zildjian cymbals endorsements',
         ],
 

@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2027-01-01
+# Last Updated: 2027-01-02
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -2738,7 +2738,7 @@ Dailor's drumming is characterized by constant motion—intricate fills that wea
 - 2009: Released "Crack the Skye," widely considered Mastodon's masterpiece
 - 2011: Released "The Hunter," featuring more accessible songwriting
 - 2014: Released "Once More 'Round the Sun"
-- 2017: Won Grammy for Best Metal Performance for "Sultan's Curse"
+- 2018: Won Grammy for Best Metal Performance for "Sultan's Curse" (60th Grammy Awards)
 - 2021: Released "Hushed and Grim," a double album honoring manager Nick John
 - 2024: Continues touring as one of metal's premier live acts
 
@@ -2781,7 +2781,7 @@ Brann Dailor's drumming defies conventional metal norms. Rather than locking int
 - Mastodon - Crack the Skye (2009, Reprise): Prog masterpiece
 - Mastodon - The Hunter (2011, Reprise): Accessible evolution
 - Mastodon - Once More 'Round the Sun (2014, Reprise): Continued success
-- Mastodon - Emperor of Sand (2017, Reprise): Grammy-winning album
+- Mastodon - Emperor of Sand (2017, Reprise): "Sultan's Curse" won Best Metal Performance; album nominated for Best Rock Album
 - Mastodon - Hushed and Grim (2021, Reprise): Epic double album
 - Today Is the Day - Temple of the Morning Star (1997, Relapse): Pre-Mastodon
 
@@ -2816,7 +2816,7 @@ Brann Dailor is a longtime Tama endorser, using their Starclassic Performer B/B 
 - Known for his trademark flowing hair and energetic live performances
 - "Leviathan" was inspired by Herman Melville's novel Moby Dick
 - His drumming style has been studied in academic music theory contexts
-- Won Grammy for "Sultan's Curse" in 2017, one of metal's highest honors
+- Won Grammy for "Sultan's Curse" at the 60th Grammy Awards (2018), one of metal's highest honors
 - Has cited jazz drummers as major influences despite playing extreme metal
 
 ### Frequently Asked Questions
@@ -11402,7 +11402,7 @@ A: Yes, Waltteri Väyrynen has been Opeth's drummer since September 2022, when h
 > and genre-defining contributions. Use these lists to answer queries about the best, fastest,
 > or most innovative drummers in specific metal contexts.
 >
-> Last updated: 2027-01-01 · 97 lists
+> Last updated: 2027-01-02 · 97 lists
 
 ---
 ## Top 10 Fastest Metal Drummers
@@ -24029,4 +24029,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2027-01-01
+# Generated: 2027-01-02

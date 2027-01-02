@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/brann-dailor"
 source: "https://metalforge.io"
-last_updated: "2026-12-30"
+last_updated: "2027-01-02"
 ---
 
 # Brann Dailor — Drum Kit & Gear Setup
@@ -52,7 +52,7 @@ Dailor's drumming is characterized by constant motion—intricate fills that wea
 - **2009** — Released "Crack the Skye," widely considered Mastodon's masterpiece
 - **2011** — Released "The Hunter," featuring more accessible songwriting
 - **2014** — Released "Once More 'Round the Sun"
-- **2017** — Won Grammy for Best Metal Performance for "Sultan's Curse"
+- **2018** — Won Grammy for Best Metal Performance for "Sultan's Curse" (60th Grammy Awards)
 - **2021** — Released "Hushed and Grim," a double album honoring manager Nick John
 - **2024** — Continues touring as one of metal's premier live acts
 
@@ -84,7 +84,7 @@ Brann Dailor's drumming defies conventional metal norms. Rather than locking int
 - **Mastodon - Crack the Skye** (2009, Reprise) — Prog masterpiece
 - **Mastodon - The Hunter** (2011, Reprise) — Accessible evolution
 - **Mastodon - Once More 'Round the Sun** (2014, Reprise) — Continued success
-- **Mastodon - Emperor of Sand** (2017, Reprise) — Grammy-winning album
+- **Mastodon - Emperor of Sand** (2017, Reprise) — "Sultan's Curse" won Best Metal Performance; album nominated for Best Rock Album
 - **Mastodon - Hushed and Grim** (2021, Reprise) — Epic double album
 - **Today Is the Day - Temple of the Morning Star** (1997, Relapse) — Pre-Mastodon
 
@@ -167,7 +167,7 @@ A: Brann Dailor's hardware includes a Tama Iron Cobra Lever Glide hi-hat stand a
 - Known for his trademark flowing hair and energetic live performances
 - "Leviathan" was inspired by Herman Melville's novel Moby Dick
 - His drumming style has been studied in academic music theory contexts
-- Won Grammy for "Sultan's Curse" in 2017, one of metal's highest honors
+- Won Grammy for "Sultan's Curse" at the 60th Grammy Awards (2018), one of metal's highest honors
 - Has cited jazz drummers as major influences despite playing extreme metal
 
 ## Signature Licks on MetalForge
@@ -211,4 +211,4 @@ Dated brand-endorsement timeline: [Brann Dailor's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

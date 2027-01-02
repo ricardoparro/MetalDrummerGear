@@ -665,7 +665,7 @@ export const articles = {
           "cymbals": "Meinl / Zildjian setup",
           "hardware": "Tama hardware; Vater sticks throughout"
         },
-        "notes": "Emperor of Sand (2017) was nominated for the Grammy for Best Metal Performance. Written during a period of illness affecting band members' family, the album has an emotional weight that Dailor's drumming and vocals serve throughout. \"Show Yourself\" became Mastodon's biggest radio hit, with Dailor's melodic drumming providing the irresistible forward motion that made it commercially accessible without sacrificing musical depth."
+        "notes": "Emperor of Sand (2017) was nominated for the Grammy for Best Rock Album, and its song \"Sultan's Curse\" won Best Metal Performance at the 60th Grammy Awards (2018). Written during a period of illness affecting band members' family, the album has an emotional weight that Dailor's drumming and vocals serve throughout. \"Show Yourself\" became Mastodon's biggest radio hit, with Dailor's melodic drumming providing the irresistible forward motion that made it commercially accessible without sacrificing musical depth."
       }
     ],
     "playingStyle": {

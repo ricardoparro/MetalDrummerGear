@@ -5618,7 +5618,7 @@ Dailor's drumming is characterized by constant motion—intricate fills that wea
           { year: '2009', event: 'Released "Crack the Skye," widely considered Mastodon\'s masterpiece' },
           { year: '2011', event: 'Released "The Hunter," featuring more accessible songwriting' },
           { year: '2014', event: 'Released "Once More \'Round the Sun"' },
-          { year: '2017', event: 'Won Grammy for Best Metal Performance for "Sultan\'s Curse"' },
+          { year: '2018', event: 'Won Grammy for Best Metal Performance for "Sultan\'s Curse" (60th Grammy Awards)' },
           { year: '2021', event: 'Released "Hushed and Grim," a double album honoring manager Nick John' },
           { year: '2024', event: 'Continues touring as one of metal\'s premier live acts' }
         ]
@@ -5650,7 +5650,7 @@ Dailor's drumming is characterized by constant motion—intricate fills that wea
           { name: 'Mastodon - Crack the Skye', year: 2009, label: 'Reprise', note: 'Prog masterpiece' },
           { name: 'Mastodon - The Hunter', year: 2011, label: 'Reprise', note: 'Accessible evolution' },
           { name: 'Mastodon - Once More \'Round the Sun', year: 2014, label: 'Reprise', note: 'Continued success' },
-          { name: 'Mastodon - Emperor of Sand', year: 2017, label: 'Reprise', note: 'Grammy-winning album' },
+          { name: 'Mastodon - Emperor of Sand', year: 2017, label: 'Reprise', note: '"Sultan\'s Curse" won Best Metal Performance; album nominated for Best Rock Album' },
           { name: 'Mastodon - Hushed and Grim', year: 2021, label: 'Reprise', note: 'Epic double album' },
           { name: 'Today Is the Day - Temple of the Morning Star', year: 1997, label: 'Relapse', note: 'Pre-Mastodon' }
         ],
@@ -5689,7 +5689,7 @@ Dailor's drumming is characterized by constant motion—intricate fills that wea
           'Known for his trademark flowing hair and energetic live performances',
           '"Leviathan" was inspired by Herman Melville\'s novel Moby Dick',
           'His drumming style has been studied in academic music theory contexts',
-          'Won Grammy for "Sultan\'s Curse" in 2017, one of metal\'s highest honors',
+          'Won Grammy for "Sultan\'s Curse" at the 60th Grammy Awards (2018), one of metal\'s highest honors',
           'Has cited jazz drummers as major influences despite playing extreme metal'
         ]
       },

@@ -2217,7 +2217,7 @@ export const DRUMMER_EVOLUTION = {
           'Expanded Meinl cymbal setup for darker tone',
           'Roland SPD-SX added for live electronics',
           'DW 9000XF extended footboard upgrade',
-          'Emperor of Sand won Grammy for Best Metal Performance',
+          '"Sultan\'s Curse" from Emperor of Sand won Grammy for Best Metal Performance (2018)',
         ],
 
         videos: [],

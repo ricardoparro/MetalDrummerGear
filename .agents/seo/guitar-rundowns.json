@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2027-01-02/early",
+  "window": "2027-01-02/daily",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -237,27 +237,6 @@
       "id": "k9VuZYP9rJw",
       "slug": "paul-gilbert",
       "added": "2026-12-26",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
-      "id": "Epa6WymeeTU",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
-      "id": "xdm9IaOehLs",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
-      "id": "wqtk-rnL8Ho",
-      "slug": null,
-      "added": "2026-12-19",
       "checked": "2026-12-26",
       "status": "pending"
     },
@@ -837,6 +816,34 @@
     },
     {
       "id": "GYPG6SQlupQ",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "r5pbOtNyH64",
+      "slug": null,
+      "added": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "Epa6WymeeTU",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "xdm9IaOehLs",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "wqtk-rnL8Ho",
       "slug": null,
       "added": "2026-12-19",
       "checked": "2027-01-02",

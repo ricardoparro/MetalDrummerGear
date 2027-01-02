@@ -383,5 +383,12 @@
     "slot": "daily",
     "slug": "jaska-raatikainen",
     "result": "proposed"
+  },
+  {
+    "date": "2027-01-02",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "alexi-laiho",
+    "result": "proposed"
   }
 ]

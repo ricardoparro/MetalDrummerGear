@@ -2463,7 +2463,7 @@ export const ALBUM_ARTICLES_META = {
     "year": 2006,
     "genre": "Thrash Metal",
     "title": "Dave Lombardo's Drum Setup on Slayer's Christ Illusion (2006)",
-    "description": "Dave Lombardo returned to Slayer after a 14-year absence for Christ Illusion (2006), the Grammy-winning thrash album. Complete gear breakdown of the Pearl Masters MCX kit, Free-Floating brass snare, and Zildjian A Custom cymbals that powered Lombardo's comeback recording.",
+    "description": "Dave Lombardo returned to Slayer after a 14-year absence for Christ Illusion (2006), whose tracks won two Best Metal Performance Grammys. Complete gear breakdown of the Pearl Masters MCX kit, Free-Floating brass snare, and Zildjian A Custom cymbals that powered Lombardo's comeback recording.",
     "ogImage": "/images/albums/christ-illusion-drums.webp",
     "datePublished": "2026-06-25",
     "dateModified": "2026-12-21",

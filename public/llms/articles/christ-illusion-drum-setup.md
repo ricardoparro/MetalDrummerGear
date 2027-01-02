@@ -1,6 +1,6 @@
 # Dave Lombardo's Drum Setup on Slayer's Christ Illusion (2006)
 
-> Dave Lombardo returned to Slayer after a 14-year absence for Christ Illusion (2006), the Grammy-winning thrash album. Complete gear breakdown of the Pearl Masters MCX kit, Free-Floating brass snare, and Zildjian A Custom cymbals that powered Lombardo's comeback recording.
+> Dave Lombardo returned to Slayer after a 14-year absence for Christ Illusion (2006), whose tracks won two Best Metal Performance Grammys. Complete gear breakdown of the Pearl Masters MCX kit, Free-Floating brass snare, and Zildjian A Custom cymbals that powered Lombardo's comeback recording.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Dave Lombardo](/llms/drummers/dave-lombardo.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-In 2006, Dave Lombardo returned to Slayer after a 14-year absence — his longest gap since leaving the band following Seasons in the Abyss in 1990. Christ Illusion was the album that marked his return, and it arrived with immediate critical and commercial impact: the track "Eyes of the Insane" won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards, making Christ Illusion the highest-profile Lombardo-era Slayer record since Reign in Blood.
+In 2006, Dave Lombardo returned to Slayer after a 14-year absence — his longest gap since leaving the band following Seasons in the Abyss in 1990. Christ Illusion was the album that marked his return, and it arrived with immediate critical and commercial impact: the track "Eyes of the Insane" won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards. A second track, "Final Six" from the album's 2007 limited edition, won the same award for Slayer at the 50th Grammy Awards in 2008.
 
 The reunion was not cosmetic. Lombardo's presence transformed Christ Illusion into something the intervening records — Diabolus in Musica, God Hates Us All, and the Paul Bostaph-era output — had lacked: the particular combination of controlled aggression and rhythmic authority that only Lombardo brought to Slayer's music. Producer Josh Abraham captured that energy at NRG Studios in North Hollywood and Westlake Studios in Los Angeles, with a modern drum sound that updated the Lombardo signature without abandoning it.
 
@@ -59,7 +59,7 @@ The transition from Paiste to Zildjian A Custom reflected both evolving sound pr
 
 ## The Grammy That Closed the Arc
 
-Christ Illusion is where the Lombardo story reached its commercial and critical peak. Not the raw debut of Show No Mercy, not the genre-defining precision of Reign in Blood — but the Grammy-winning comeback record that proved the 16-year arc still had trajectory.
+Christ Illusion is where the Lombardo story reached its commercial and critical peak. Not the raw debut of Show No Mercy, not the genre-defining precision of Reign in Blood — but the comeback record whose tracks won Slayer two Grammys, and that proved the 16-year arc still had trajectory.
 
 The Pearl MCX kit and Zildjian A Custom cymbals that Lombardo chose for these sessions reflect a drummer who had evolved beyond the attack-first approach of 1986. The darker tuning, the Free-Floating brass snare, the more textured playing on tracks like "Eyes of the Insane" and "Jihad" — these are the choices of a player who had spent twenty years developing beyond blast beats and double bass onslaughts.
 
@@ -71,6 +71,7 @@ For drummers studying the Lombardo catalog, Christ Illusion belongs between Seas
 
 - First Lombardo Slayer album since Seasons in the Abyss (1990) — a 16-year arc gap
 - "Eyes of the Insane" won Grammy for Best Metal Performance at the 2007 Grammy Awards
+- "Final Six", from the 2007 limited edition, won Best Metal Performance at the 50th Grammy Awards (2008)
 - Pearl Masters MCX kit replaced the Tama Artstar II of the Reign in Blood era
 - Darker, deeper tuning than classic 1986 Lombardo sound
 - Produced by Josh Abraham — modern drum sound with preserved Lombardo signature
@@ -89,11 +90,11 @@ A: Dave Lombardo recorded Christ Illusion (2006) using a Pearl Masters MCX kit i
 
 **Q: Is Christ Illusion Lombardo's first Slayer album after his return?**
 
-A: Christ Illusion (2006) was Lombardo's second stint with Slayer, but it was his first album after the major gap: he had left after Seasons in the Abyss in 1990, a 14-year absence during which Paul Bostaph recorded Divine Intervention, Undisputed Attitude, Diabolus in Musica, and God Hates Us All. Christ Illusion is the album that fully marked his comeback and captured critical attention — particularly after winning the Grammy for Best Metal Performance.
+A: Christ Illusion (2006) was Lombardo's second stint with Slayer, but it was his first album after the major gap: he had left after Seasons in the Abyss in 1990, a 14-year absence during which Paul Bostaph recorded Divine Intervention, Undisputed Attitude, Diabolus in Musica, and God Hates Us All. Christ Illusion is the album that fully marked his comeback and captured critical attention — particularly after "Eyes of the Insane" won the Grammy for Best Metal Performance.
 
 **Q: Did Christ Illusion win a Grammy?**
 
-A: Yes. The track "Eyes of the Insane" from Christ Illusion won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards. It was Slayer's first Grammy win. The recognition was notable not just for the band but for Lombardo specifically — it was the highest-profile Grammy recognition of his drumming career.
+A: Not the album itself — two of its tracks did. "Eyes of the Insane" won the Grammy Award for Best Metal Performance at the 49th Grammy Awards (February 2007), Slayer's first Grammy win. "Final Six", from the album's 2007 limited edition, won the same category at the 50th Grammy Awards (February 2008). Slayer's Grammy.com artist page lists two wins from five nominations.
 
 **Q: What snare did Dave Lombardo use on Christ Illusion?**
 
@@ -120,4 +121,4 @@ A: Dave Lombardo used Zildjian A Custom series cymbals on Christ Illusion — a 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

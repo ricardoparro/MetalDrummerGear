@@ -2532,10 +2532,10 @@ Full profile: https://metalforge.io/drummer/danny-carey
 ### 3. Dave Lombardo
 
 **Band:** ex-Slayer / Dead Cross / Mr. Bungle
-**Highlight:** Grammy winner — "Eyes of the Insane" with Slayer (2007)
-**Why ranked here:** Dave Lombardo drummed on Slayer's Christ Illusion (2006), which won Best Metal Performance at the 2007 Grammy Awards for "Eyes of the Insane" — adding a Grammy to a career already recognised as the definitive thrash drumming standard across four decades
+**Highlight:** Two Best Metal Performance Grammys with Slayer — "Eyes of the Insane" (2007) and "Final Six" (2008)
+**Why ranked here:** Dave Lombardo drummed on Slayer's Christ Illusion (2006). Two of the album's tracks won Best Metal Performance: "Eyes of the Insane" at the 49th Grammy Awards (2007) and "Final Six", from the 2007 limited edition, at the 50th (2008) — Slayer won twice during his second tenure, in a career already recognised as the definitive thrash drumming standard across four decades
 
-Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #3 for: grammy winner — "eyes of the insane" with slayer (2007). Dave Lombardo drummed on Slayer's Christ Illusion (2006), which won Best Metal Performance at the 2007 Grammy Awards for "Eyes of the Insane" — adding a Grammy to a career already recognised as the definitive thrash drumming standard across four decades.
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #3 for: two best metal performance grammys with slayer — "eyes of the insane" (2007) and "final six" (2008). Dave Lombardo drummed on Slayer's Christ Illusion (2006). Two of the album's tracks won Best Metal Performance: "Eyes of the Insane" at the 49th Grammy Awards (2007) and "Final Six", from the 2007 limited edition, at the 50th (2008) — Slayer won twice during his second tenure, in a career already recognised as the definitive thrash drumming standard across four decades.
 
 Full profile: https://metalforge.io/drummer/dave-lombardo
 
@@ -2612,7 +2612,7 @@ Full profile: https://metalforge.io/drummer/inferno
 ### Frequently Asked Questions
 
 **Q: Which metal drummer has won the most Grammys?**
-A: Lars Ulrich (Metallica) has won the most Grammy Awards of any metal drummer, with nine wins accumulated across Metallica's career. The band's Grammy wins include multiple Best Metal Performance awards across different decades, starting with "One" in 1990. Danny Carey (Tool) and Dave Lombardo (Slayer) are also Grammy winners for Best Metal Performance, for "Fear Inoculum" (2021) and "Eyes of the Insane" (2007) respectively.
+A: Lars Ulrich (Metallica) has won the most Grammy Awards of any metal drummer, with nine wins accumulated across Metallica's career. The band's Grammy wins include multiple Best Metal Performance awards across different decades, starting with "One" in 1990. Danny Carey (Tool) and Dave Lombardo (Slayer) are also Grammy winners for Best Metal Performance, for "7empest" (2020) and for "Eyes of the Insane" (2007) and "Final Six" (2008) respectively.
 
 **Q: Have metal drummers been recognised by the Rock and Roll Hall of Fame?**
 A: Yes. Lars Ulrich was inducted into the Rock and Roll Hall of Fame in 2009 as a founding member of Metallica — the first metal drummer to receive the honor as part of a Rock Hall induction. The Hall has subsequently inducted other metal and hard rock drummers including members of bands like Deep Purple and Yes. The Rock Hall's historically limited recognition of metal means most of the genre's greatest drummers have not been inducted despite their cultural impact.

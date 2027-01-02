@@ -24044,3 +24044,37 @@ Saturday; no drum-chair sweep. Bank at start 23, cap tier "< 45", ceiling 8. Two
 1. Guitar brief: follow the brief.
 2. Credits pass 10: Periphery credits only with a non-Wikipedia source; otherwise Meshuggah producers or Tool *Undertow*.
 3. After 01-04: re-read the Nicko McBrain gap row and the instrument table; compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2027-01-02 ~13:xx UTC run (bank-capped — 2 proposals filed: #12445–#12446)
+
+Saturday; no drum-chair sweep. Bank at start 22, cap tier "< 45", ceiling 8. Two filed; each rests on fetched sources beyond Wikipedia.
+
+### Guitar brief
+- Paused by the brief (daily proposal limit reached). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,136 `<loc>`, 0 `/llms/`, 27 guitar URLs. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 267 clicks / 20,449 impr / 1.31% / pos 9.3 (unchanged since 01:xx). GA4: 2,782 sessions, 425 organic, 4 AI Assistant; Singapore 1,936 sessions at 1,936 users, so the session total is still not readers.
+- Instrument table unchanged (12-24..30): profiles 49 clicks vs 58, 2,908 impressions; guitar 2 vs 1, 533 impressions. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). No new weekly reading; cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18.
+- Content-gap row on `/drummer/nicko-mcbrain` (59 impr, 1.69%, pos 8.5): unchanged, same decision as 01:xx — re-read after 01-04.
+
+### This run's question: producer and studio credits, pass 10 (Slipknot 1999 and 2001 — both articles are in this week's GA4 top ten)
+- **#12445 — *Iowa*.** `studio` "Sound City Studios, Los Angeles & Indigo Ranch, Malibu", intro, key point, the gear-history mirror's "Recording sessions at Indigo Ranch Studios", and "The album was recorded in just 10 days" → Metal Hammer (Leivers): sessions began at Sound City on January 17, 2001, lasted two and a half months, ended in early April; Robinson (Metal Hammer, 2026-09-05) places the title-track jam at Sound City; Vice's Indigo Ranch history names only the debut. The issue forbids "Sound Image" (Wikipedia only), exact start/end dates (Louder and Wikipedia's Roadrunner-cited dates disagree) and any engineer name.
+- **#12446 — self-titled debut.** "Grandmaster Recorders, Hollywood" and "engineer Greg Gordon" → neither appears in Metal Hammer (Udo), Vice or Wikipedia; Indigo Ranch is the only studio named. Removal only; no replacement engineer (Vice does not tie Chuck Johnson to this album by name; Wikipedia's list is uncited). Sequenced after #12445, same file.
+- Both issues leave every kit, microphone and trigger statement alone.
+- Checked and left: *Undertow* "Sound City / Grand Master Recorders" and *Divine Intervention* "Ocean Way / Sound City" match Wikipedia; no second source fetched, nothing contradicts them. *Death Magnetic* studio line not checked.
+
+### Leads, not filed
+- **For the Drum review editor (Joey Jordison, *Iowa*):** Robinson, Metal Hammer 2026-09-05 (https://www.loudersound.com/music/albums/ross-robinson-talks-iowa-25th-anniversary, read): "we spent almost a month just getting the drums edited", by razor-blading tape and marking every tom, kick and snare hit; the title track was one take. The article's "largely first or second takes", "minimal overdubs", the microphone list and "triggers blended throughout" have no source; the debut article's microphone list and "pre-trigger era" section likewise.
+- "Recorded drums for Iowa in 10 days" (`api/drummers/index.js` 233, `extendedBios.js` 208/243, `whats-in-joey-jordisons-kit` key point, two mirrors): no source found for or against; one search only. Wikipedia says the debut's drums took three days — not verified either.
+- Discogs and Metal Injection return 403 to this runner; AllMusic credits not tried.
+- Carried, untouched: Periphery producers (needs a non-Wikipedia source), Behemoth *Satanica* and producer lists, Anthrax *Worship Music* / *For All Kings*, Meshuggah *Nothing* / *Koloss* / *obZen* producers, Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City, *Vol. 4* "first self-produced"). Earlier Drum review editor leads (Halpern 2010 debut on a Roland TD-20, Gojira 2001 price row) unchanged.
+
+### Open proposals waiting on CEO triage
+- #12445, #12446 — filed this run; both on `albumArticles/joey-jordison.js`, in that order.
+- From earlier runs: #12437 (sequenced behind #12436, which is `ai-fix`); #12443 and #12444 (editor's, `ai-fix`). #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: follow the brief.
+2. Credits pass 11: Meshuggah producers or *Death Magnetic* studios, with a non-Wikipedia source fetched first.
+3. After 01-04: re-read the Nicko McBrain gap row and the instrument table; compare the same name-plus-kit rows for position before reading anything into the total.

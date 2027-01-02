@@ -39,7 +39,7 @@ The dual bass drum configuration was already a Mario signature by this point: tw
 
 The four-tom setup — two rack toms and two floor toms — was the same configuration Mario would carry forward into From Mars to Sirius and beyond. Minimalist by death metal standards, it forced creativity within constraints, with tom patterns that function almost as melodic counterpoints to the guitar riffs.
 
-What separates The Link's drum sound from Mario's later work is the room. Recorded in Bayonne without the converted swimming pool acoustics of the From Mars sessions, the kit sounds tighter and more direct — less reverberant, more immediate. This gives The Link a different energy: more claustrophobic, more urgent, regardless of what brand produced it.
+What separates The Link's drum sound from Mario's later work is the room. Recorded in Bayonne, the kit sounds tighter and more direct — less reverberant, more immediate. This gives The Link a different energy: more claustrophobic, more urgent, regardless of what brand produced it.
 
 ### Power in a Shell: The Starclassic Snare
 
@@ -91,7 +91,7 @@ Gojira's discography cluster — from [The Link](/articles/the-link-drum-setup) 
 - Pre-endorsement era — Mario's first documented drum brand deal (Tama) began in 2010, not 2003
 - Dual 22" x 18" bass drums — same configuration used through entire career
 - Shell brand and material unconfirmed for these sessions
-- Tighter, more direct room sound compared to the From Mars swimming pool sessions
+- Tighter, more direct room sound
 - Estimated kit value: $600-1,000 (2003) — typical mid-tier working-drummer kit pricing
 - Estimated snare value: $250-350 (2003)
 
@@ -103,7 +103,7 @@ A: On Gojira's The Link (2003), Mario Duplantier played a Tama Starclassic Perfo
 
 **Q: How did Mario's setup differ between The Link and From Mars to Sirius?**
 
-A: Between The Link (2003) and From Mars to Sirius (2005), Mario Duplantier made two incremental gear refinements within the same Tama/Zildjian relationship. First, he moved from the Tama Starclassic Performer to the full Tama Starclassic Bubinga, which delivered a deeper, more resonant sound with greater sustain. Second, his cymbals evolved from the brighter, forward-projecting Zildjian A and ZBT series to Zildjian K Custom Darks, which have a warmer, more complex harmonic character that defined the atmospheric passages on From Mars. The core configuration (dual bass drums, four toms, single pedals per kick) remained unchanged. The recording environment also changed dramatically: The Link used direct, close-miked recording in Bayonne, while From Mars benefited from the natural reverb of the Duplantiers' converted swimming pool studio.
+A: Between The Link (2003) and From Mars to Sirius (2005), Mario Duplantier made two incremental gear refinements within the same Tama/Zildjian relationship. First, he moved from the Tama Starclassic Performer to the full Tama Starclassic Bubinga, which delivered a deeper, more resonant sound with greater sustain. Second, his cymbals evolved from the brighter, forward-projecting Zildjian A and ZBT series to Zildjian K Custom Darks, which have a warmer, more complex harmonic character that defined the atmospheric passages on From Mars. The core configuration (dual bass drums, four toms, single pedals per kick) remained unchanged.
 
 **Q: What cymbals does Mario Duplantier use on The Link?**
 
@@ -125,4 +125,4 @@ A: Mario Duplantier used Zildjian A and ZBT series cymbals on Gojira's The Link 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

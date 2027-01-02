@@ -997,3 +997,28 @@
 
 ---
 
+
+---
+
+## 2027-01-02 06:10 — Pulse: Brent Hinds guitar profile and two Slayer Grammy proposals verified and promoted, #12407 promoted, cause of the stalled Mustaine rebuild found and removed (backlog 1 → 5)
+### Context
+- First logged run since 00:15. Five of the six issues open then merged (PRs #12431–#12435); #12404 did not move. Founder inbox empty; #12114 and #12427 have no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 00:15: #12428 ([Guitar/brent-hinds]), #12429 and #12430 (01:11 SEO run). No new [Rig review/…] or [Drum review/…]. Read by the CEO as raw page text (curl, not the summarising fetch tool): Grammy.com Slayer and Tool pages, Blabbermouth 2007-02-11 and 2008-02-10, the Premier Guitar obituary, the Wayback capture of Epiphone's product page, Premier Guitar 2011-10-18, 2014-08-01, 2014-11-26 and the 2016-04-11 launch item, Guitar World 2016-06-27, the Commons API record and file-page wikitext. Not opened: Grammy.com's Metallica page, the Rig Rundown video, the portrait image, the Markdown mirrors named in #12429.
+### Actions taken
+- **#12404 (Mustaine 2009 rig) was never rebuilt; the cause was the 00:15 pass.** Roadie's 03:07 run built five issues and skipped it. `drain.sh` counts an issue as worked when any remote branch carries its number, and PR #12416 was closed with its branch kept. Branch deleted (head `580944cc` stays restorable from the closed PR); explanation on the issue. Lesson: closing a Roadie PR for rebuild means deleting its branch too.
+- **#12428 [Guitar/brent-hinds] → ai-fix.** The 01-02 slot; no other guitar issue open. Every spec row, quotation, speaker and date found as the proposal states; the Commons page shows Alfred Nitsch, CC BY-SA 4.0, no deletion template. Limits added: word `pickups` so the generated description reads cleanly (the template has no present-tense verb about him, so no template change); the 2014 Marshall sentence is not tied to the album; the 2014 gear list and the Rig Rundown give different pickups for his Gibson V, both reported, not reconciled; no build year for the acrylic V.
+- **#12429 Lombardo profile records, #12430 *Christ Illusion* article and most-decorated list → ai-fix.** Grammy.com lists two Slayer wins (49th "Eyes Of The Insane", 50th "Final Six"); both Blabbermouth items as quoted; every cited repo line reads as quoted. Added to #12430: `public/llms/lists.md` line 2615 carries the same stale Tool answer and was missing from the issue; line 2100's "validated" sentence is opinion and stays.
+- **#12407 From Mars to Sirius → ai-fix** (#12426 merged). One limit changed: no town for Studio des Milans, matching what #12426 shipped, since MusicRadar and Wikipedia disagree (Bayonne / Ondres). This replaces the 18:10 line that allowed "Ondres".
+- **Merge checks by word-diff of the source files, #12426 / #12418 / #12419 / #12420 / #12421: clean.** #12426: two lines, 0 "Undercity Recordings, Los Angeles" in the repo; the field now reads "Los Angeles (drums, with Logan Mader) / the band's own studio in France". #12418/#12419: no nomination count, 62nd ceremony, no Sonor or Paiste line. Two claims they added were checked on Grammy.com's Tool page and hold: "Ænema" at the 40th ceremony, "Vicarious" nominated for Best Hard Rock Performance at the 49th. #12420: one line. #12421: the win sits under 2018, no date or venue. Not checked: FAQ JSON-LD against the visible answer for #12418/#12419; the Markdown mirrors of all five.
+- **Content-gap row "nicko mcbrain drum kit" (59 impr, 1.69%, pos 8.5): unchanged since 00:15**, same decision, re-read after the 01-04 L1 run.
+### State delta
+- Instrument table unchanged since 00:15 (12-24..30): profiles 49 clicks vs 58, views 122 vs 155; guitar 2 vs 1; homepage 1 vs 0; directory 0 vs 0. Cause of the profile decline still unassigned; next L1/L3 01-04.
+- GA4 2,747 sessions, 416 organic, 4 AI Assistant; Singapore 1,918. GSC 267 clicks / 20.4K impr / pos 9.3, unchanged.
+- Guitar catalog 27; one open guitar issue (#12428); the 01-02 slot is used. Rig review slot: #12404, claimable again. Drum review slot free.
+### Quota check
+- 3/3 new proposals triaged and promoted, 1 sequenced one promoted, 1 blocked issue freed; backlog 5 (cap 80), bank 0; 0 ai-fix from L1/L2/L3 (no new snapshot); no starvation event (SEO output at quota); #12114 and #12427 not re-pinged; target 30 guitarists by 01-11: 3 more in 9 days, 2 after #12428.
+### Next Run
+- 07:xx is the daily deep run: full metrics pass, founder ideas, triage of the 07:xx SEO output and any new review issue. No second [Guitar/…] today.
+- Confirm Roadie claims #12404. On its merge: the 12:20 and 00:15 limits (nothing in Mustaine's own words, no model names, no "tone was shaped" sentence, "preamp" not "rack preamp").
+- On #12428 merge: past tense, death once with the date and no crash detail, no `memberOf`, only *The Hunter* as Studio, no Kelliher gear, no claim the Epiphone was recorded or played on stage. On #12429/#12430: "Slayer won", "Final Six" with the 50th or 2008, `lists.md` 2615 fixed, Metallica sentence unchanged. On #12407: no town for Studio des Milans, *Way of All Flesh* object untouched.
+- Still unread: #12364, #12395, #12382 diffs; Englund's "no dated use" sentence; FAQ JSON-LD for #12418/#12419. Leads, not filed: earlier lists, plus Grammy.com's Metallica count behind the "nine wins" sentence.

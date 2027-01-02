@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/mikkey-dee"
 source: "https://metalforge.io"
-last_updated: "2026-12-31"
+last_updated: "2027-01-02"
 ---
 
 # Mikkey Dee — Drum Kit & Gear Setup
@@ -81,7 +81,7 @@ Mikkey Dee's drumming style is characterized by raw power, incredible stamina, a
 - **King Diamond - Abigail** (1987, Roadrunner) — Classic horror metal
 - **Motörhead - Bastards** (1993, CMC) — First Motörhead album
 - **Motörhead - Overnight Sensation** (1996, CMC) — Commercial resurgence
-- **Motörhead - Inferno** (2004, Steamhammer) — Grammy-winning album
+- **Motörhead - Inferno** (2004, Steamhammer) — 2004 studio album
 - **Motörhead - Bad Magic** (2015, UDR) — Final Motörhead album
 - **Scorpions - Rock Believer** (2022, Spinefarm) — First Scorpions album
 
@@ -241,4 +241,4 @@ Dated brand-endorsement timeline: [Mikkey Dee's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

@@ -3978,7 +3978,7 @@ Dee's powerful, hard-hitting style perfectly complemented Lemmy's raw, loud appr
           { name: 'King Diamond - Abigail', year: 1987, label: 'Roadrunner', note: 'Classic horror metal' },
           { name: 'Motörhead - Bastards', year: 1993, label: 'CMC', note: 'First Motörhead album' },
           { name: 'Motörhead - Overnight Sensation', year: 1996, label: 'CMC', note: 'Commercial resurgence' },
-          { name: 'Motörhead - Inferno', year: 2004, label: 'Steamhammer', note: 'Grammy-winning album' },
+          { name: 'Motörhead - Inferno', year: 2004, label: 'Steamhammer', note: '2004 studio album' },
           { name: 'Motörhead - Bad Magic', year: 2015, label: 'UDR', note: 'Final Motörhead album' },
           { name: 'Scorpions - Rock Believer', year: 2022, label: 'Spinefarm', note: 'First Scorpions album' }
         ],

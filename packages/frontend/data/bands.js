@@ -2913,6 +2913,29 @@ export const bands = {
 export function getBand(slug) { return bands[slug] || null; }
 export function getAllBandSlugs() { return Object.keys(bands); }
 export function getAllBands() { return Object.values(bands); }
+/**
+ * Convert a free-text `period` string (e.g. "1992-1996, 1997-2001, 2013-2019;
+ * reunion shows 2024-2025", "early 2000s-present", "1989/1990-2006") into
+ * schema.org-safe startDate/endDate values. Multi-stint and qualified periods
+ * collapse to first year / last year; anything that isn't a clean year is
+ * omitted rather than guessed (Issue #12177).
+ * @param {string} period
+ * @returns {{startDate?: string, endDate?: string}}
+ */
+export function periodToSchemaDates(period) {
+  if (!period || typeof period !== 'string') return {};
+  const result = {};
+  if (/^\d{4}(?!\d|\/)/.test(period)) {
+    result.startDate = period.slice(0, 4);
+  }
+  if (!period.includes('present')) {
+    const years = period.match(/\d{4}/g);
+    if (years && years.length > 0) {
+      result.endDate = years[years.length - 1];
+    }
+  }
+  return result;
+}
 export function hasBand(slug) { return slug in bands; }
 export function hasFaq(slug) { const band = bands[slug]; return band && Array.isArray(band.faq) && band.faq.length > 0; }
 export function getBandFaq(slug) { const band = bands[slug]; return band?.faq || null; }

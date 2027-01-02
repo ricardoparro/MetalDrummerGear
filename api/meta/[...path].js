@@ -21,7 +21,7 @@ import { ALBUM_ARTICLES } from '../../packages/frontend/data/albumArticles.js';
 // Issue #1172: band-specific SSR meta for /bands/<slug> and /bands index pages.
 // Issue #4769: getCurrentDrummer/getDrumChairChanges derive "who drums for X now"
 // and the /bands/drum-chair-changes timeline straight from drummerHistory.
-import { bands as BAND_DATA, getCurrentDrummer, getDrumChairChanges, generateMemberOfFromDrummer } from '../../packages/frontend/data/bands.js';
+import { bands as BAND_DATA, getCurrentDrummer, getDrumChairChanges, generateMemberOfFromDrummer, periodToSchemaDates } from '../../packages/frontend/data/bands.js';
 // Issue #1202: individual technique page SSR meta for /technique/<slug> and /technique/<slug>/drummers.
 import { getTechniqueBySlug, getAllTechniques, getRelatedTechniques } from '../../packages/frontend/data/techniques.js';
 // Issue #1209: lick page SSR meta for /licks, /drummers/<slug>/licks, /drummers/<slug>/licks/<slug>.
@@ -3263,10 +3263,7 @@ export function getMetaForPath(pathname) {
                       } : {}),
                     },
                     roleName: m.role,
-                    ...(m.period ? {
-                      startDate: m.period.split('-')[0],
-                      ...(m.period.includes('present') ? {} : { endDate: m.period.split('-')[1] })
-                    } : {}),
+                    ...(m.period ? periodToSchemaDates(m.period) : {}),
                   }))
                 : drummerHistory.map(h => ({
                     '@type': 'OrganizationRole',
@@ -3279,10 +3276,7 @@ export function getMetaForPath(pathname) {
                       } : {}),
                     },
                     roleName: 'Drums',
-                    ...(h.period ? {
-                      startDate: h.period.split('-')[0],
-                      ...(h.period.includes('present') ? {} : { endDate: h.period.split('-')[1] })
-                    } : {}),
+                    ...(h.period ? periodToSchemaDates(h.period) : {}),
                   }))
               ),
               ...(band.sameAs && band.sameAs.length ? { sameAs: band.sameAs } : {}),

@@ -4999,7 +4999,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Joey Jordison's legendary drum setup on Slipknot's Iowa. The most intense album of the nu-metal era, featuring some of the most demanding drumming ever recorded.",
     "ogImage": "/images/albums/iowa-drums.webp",
     "datePublished": "2026-03-08",
-    "dateModified": "2026-03-08",
+    "dateModified": "2027-01-02",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Ross Robinson"

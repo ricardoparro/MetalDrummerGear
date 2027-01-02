@@ -5781,7 +5781,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mario Duplantier's drum kit and techniques on Gojira's landmark album From Mars to Sirius. Learn about the gear behind 'Flying Whales' and the band's environmental metal sound.",
     "ogImage": "/images/albums/from-mars-to-sirius-drums.webp",
     "datePublished": "2026-03-19",
-    "dateModified": "2026-03-19",
+    "dateModified": "2027-01-02",
     "isAlbumArticle": true,
     "label": "Listenable Records",
     "producer": "Gojira (self-produced)"

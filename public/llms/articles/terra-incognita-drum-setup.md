@@ -63,7 +63,7 @@ What Mario Duplantier did in Bayonne in 2001 was not glamorous. He recorded a me
 
 What is remarkable, listening back twenty-five years later, is how much of Mario's mature voice is already audible through that roughness. The four-tom tribal phrasing, the grooving double bass, the dynamic patience, the restrained cymbal work — all of it is here, in embryonic form, on a kit that cost less than what his Zildjian cymbal rig alone would cost on Magma fifteen years later.
 
-That is the editorial value of being honest about pre-endorsement gear. The lesson of Terra Incognita is not "buy a Pearl Export." It is that the player matters more than the equipment, and that the rhythmic instincts a drummer develops in their early twenties — on whatever gear they can afford — will define the rest of their career. Mario Duplantier became Mario Duplantier on a budget kit in a Bayonne home studio in 2001. The Tama, the Zildjian signature cymbals, the signature sticks, the world tours, the swimming pool studio, the Grammy nominations — all of it came later, built on the foundation that this album documents.
+That is the editorial value of being honest about pre-endorsement gear. The lesson of Terra Incognita is not "buy a Pearl Export." It is that the player matters more than the equipment, and that the rhythmic instincts a drummer develops in their early twenties — on whatever gear they can afford — will define the rest of their career. Mario Duplantier became Mario Duplantier on a budget kit in a Bayonne home studio in 2001. The Tama, the Zildjian signature cymbals, the signature sticks, the world tours, the Grammy nominations — all of it came later, built on the foundation that this album documents.
 
 For drummers studying Gojira's arc, Terra Incognita is where the story starts. The signature gear and the breakthrough records come next.
 
@@ -93,7 +93,7 @@ A: Mario's long-running Zildjian endorsement belongs entirely to the post-endors
 
 **Q: Where and how was Terra Incognita recorded?**
 
-A: Terra Incognita was self-produced by Joe Duplantier and Mario Duplantier in a DIY home-studio environment in Bayonne, France, and released on June 16, 2001 through the small French label Gabriel Editions. There was no name producer, no commercial studio, and no significant budget for outboard gear or acoustic treatment. The drums were close-mic'd into an untreated room with minimal ambience — a very different sonic frame from the converted swimming pool studio the brothers would use on From Mars to Sirius four years later.
+A: Terra Incognita was self-produced by Joe Duplantier and Mario Duplantier in a DIY home-studio environment in Bayonne, France, and released on June 16, 2001 through the small French label Gabriel Editions. There was no name producer, no commercial studio, and no significant budget for outboard gear or acoustic treatment. The drums were close-mic'd into an untreated room with minimal ambience.
 
 **Q: Why is Terra Incognita called Gojira's debut when the band had released earlier material?**
 
@@ -119,4 +119,4 @@ A: Terra Incognita is the 2001 origin point of Mario's recorded discography. Fro
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

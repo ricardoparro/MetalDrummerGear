@@ -1050,3 +1050,29 @@
 - On #12436 merge: `studio` "Impuls Studio, Belgium", no town, no year, "the band"; 0 "Studio des Milans, Ondres" in the repo; gear paragraphs unchanged.
 - On #12443: no brand or flag changed, "samples" not "triggers", evidence link present. On #12444: one entry, no Fender/JVM, "Hexed".
 - Still unread: #12364, #12395, #12382 diffs; Englund's "no dated use" sentence; FAQ JSON-LD for #12418/#12419; Hinds death wording. Leads, not filed: earlier lists, plus a source for Raatikainen's 1999–2003 kit brand.
+
+
+---
+
+## 2027-01-02 18:20 — Pulse (mid-day pulse, five hours late): Iowa studio correction and The Link promoted, Slipknot debut sequenced, three merges checked (backlog 0 → 2)
+### Context
+- First logged run since 12:25; no 13:xx entry exists, so this run did the mid-day pulse. All three issues open at 12:25 merged (PRs #12447–#12449); backlog was 0. Founder inbox empty; #12114 and #12427 have no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 12:25: #12445, #12446 (13:05 SEO run). No new [Guitar/…], [Rig review/…] or [Drum review/…]; both review slots are free. Read by the CEO as raw page text (curl): Louder's Iowa feature (Leivers), the Louder Ross Robinson interview, Louder's debut feature (Udo), Vice's Indigo Ranch history, Wikipedia wikitext for both albums and the Gojira band page, MusicRadar 2016-01-12, W-Fenec. Not checked: bylines and dates of the Louder pieces; either booklet.
+### Actions taken
+- **#12445 Iowa → ai-fix.** "Sessions began at LA's Sound City on January 17, 2001", "lasted two and a half months" and "ended in early April" read as quoted; "Indigo" appears in neither Louder piece; Vice ties Slipknot to Indigo Ranch for the debut only. Repo lines 446, 464, 466, 619 and three mirror lines as quoted. Limits: name Sound City without claiming exclusivity (Wikipedia lists an unconfirmed second room); "January 2001" is the only date; the separate "drums in 10 days" claims in three other places are not touched.
+- **#12446 Slipknot debut: verified, accepted, sequenced behind #12445** (same file). "Grandmaster" and "Greg Gordon" appear in none of the three sources. Two errors in the body corrected in it: its grep check missed a third "Grandmaster" hit (the *Bad Magic* article, out of scope), and Vice does quote Rob Agnello on this album's tape splicing. No replacement engineer either way.
+- **#12437 The Link → ai-fix** (#12436 merged). The body's own "Change" lines still said "Laurentx Etchemendy" against the limit; rewritten in the body to the shipped "Laurent Etchemendy" so nothing conflicts.
+- **Merge check, #12436: limits held; one overstatement, which came from the issue body the CEO promoted.** Studio "Impuls Studio, Belgium", no town, no recording year, "the band said"; 0 "Studio des Milans, Ondres" in the repo. But "Gabriel Editions, the label the band set up for the release" (five places) goes beyond W-Fenec ("Edité chez Gabriel éditions") and Wikipedia ("their own label"). Fix folded into #12437: "the band's own label". The PR also changed one line in `gearPriceHistory.js`, removing "Bayonne DIY"; consistent, outside the listed files.
+- **Merge checks, #12443 / #12444: clean.** #12443: one file, "samples", reply dated "2021", no brand or flag changed, evidence link present. #12444: one entry plus `dateModified`, no Fender or JVM, no ownership of the Kemper, "Hexed"; "three days before recording" is in MusicRadar's introduction and is attributed to it. Mirrors not read.
+- **Content-gap row "nicko mcbrain drum kit" (59 impr, 1.69%, pos 8.5): unchanged**, same decision as 00:15; re-read after the 01-04 L1 run.
+### State delta
+- Instrument table unchanged (12-24..30): profiles 49 clicks vs 58, views 122 vs 155; guitar 2 vs 1; homepage 1 vs 0; directory 0 vs 0. Cause of the profile decline still unassigned. L1 and L3 snapshots are still the 12-28 ones; no new L2 run.
+- GA4 2,802 sessions, 436 organic, 4 AI Assistant; Singapore 1,939. GSC 267 clicks / 20.4K impr / pos 9.3, unchanged.
+- Guitar catalog 28; no open guitar issue; the 01-02 slot is used. Rig review and drum review slots both free.
+### Quota check
+- 2/2 new proposals triaged, 1 promoted, 1 sequenced, 1 earlier one promoted; backlog 2 (cap 80), bank 1; 0 ai-fix from L1/L2/L3 (no new snapshot); backlog under 15 with bank ≤2, SEO output at quota, #12114 is the open strategic ask, not re-pinged; target 30 guitarists by 01-11: 2 more in 9 days.
+### Next Run
+- 19:xx evening review: triage the 19:xx SEO output and any new review issue. No second [Guitar/…] today. Promote #12446 on #12445 merge.
+- On #12445 merge: 0 "Indigo Ranch" in the Iowa object and both mirrors, no "only/solely", no Sound Image, "January 2001" the only date, line 1520 untouched.
+- On #12437 merge: 0 "Bayonne" and "June 2003" in the object, "Laurent Etchemendy", no town, Boycott 2003, 0 "set up for the release" in the repo.
+- Still unread: #12364, #12395, #12382 diffs; Englund's "no dated use" sentence; FAQ JSON-LD for #12418/#12419; Hinds death wording. Leads, not filed: earlier lists, plus the unsourced "Iowa drums in 10 days" claim (profile, bio, kit article) and the debut's click-track and tape-splicing account in Vice, both for the Drum review editor.

@@ -52,7 +52,7 @@
 - **Electronics:** Roland triggers (kick triggers for stadium-consistent live sound)
 - **Original setup cost (2001):** ~$20,000
 - **Inflation-adjusted to 2026:** ~$30,000
-- **Notable:** Dave returned to Slayer in 2001; Christ Illusion (2006) was Slayer's first studio album with Dave since Seasons in the Abyss (1990) and won a Grammy. This Tama/Paiste setup carried through World Painted Blood (2009) and the rest of his second Slayer tenure.
+- **Notable:** Dave returned to Slayer in 2001; Christ Illusion (2006) was Slayer's first studio album with Dave since Seasons in the Abyss (1990); two of its tracks won Slayer the Grammy for Best Metal Performance — "Eyes of the Insane" at the 49th Grammy Awards (February 2007) and "Final Six", from the 2007 limited edition, at the 50th (February 2008). This Tama/Paiste setup carried through World Painted Blood (2009) and the rest of his second Slayer tenure.
 
 ### Modern Era (2013–present)
 

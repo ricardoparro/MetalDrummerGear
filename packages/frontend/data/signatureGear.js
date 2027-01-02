@@ -1264,7 +1264,7 @@ Nearly four decades after "Reign in Blood," the Promark Dave Lombardo Signature 
           artist: 'Slayer',
           year: 2006,
           cover: '/images/albums/christ-illusion.webp',
-          note: 'Grammy-winning performance during the 2Bx era',
+          note: 'Two of its tracks won Slayer Best Metal Performance Grammys (2007, 2008)',
         },
       ],
       tours: [

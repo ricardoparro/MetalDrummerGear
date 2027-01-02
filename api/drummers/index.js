@@ -515,7 +515,7 @@ const drummers = [
           hardware: 'Tama Iron Cobra 900 Double Pedal, Tama 1st Chair Throne',
           sticks: 'Promark Dave Lombardo Signature 2Bx'
         },
-        notes: 'Christ Illusion won a Grammy for Best Metal Performance.'
+        notes: 'Two tracks from Christ Illusion won Slayer the Grammy for Best Metal Performance: "Eyes of the Insane" at the 49th Grammy Awards (February 2007) and "Final Six", from the 2007 limited edition, at the 50th (February 2008).'
       },
       {
         era: 'Post-Slayer Projects',

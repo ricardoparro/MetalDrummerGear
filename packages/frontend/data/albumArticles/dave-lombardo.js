@@ -1820,7 +1820,7 @@ export const articles = {
     "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Dave Lombardo's Drum Setup on Slayer's Christ Illusion (2006)",
-    "description": "Dave Lombardo returned to Slayer after a 14-year absence for Christ Illusion (2006), the Grammy-winning thrash album. Complete gear breakdown of the Pearl Masters MCX kit, Free-Floating brass snare, and Zildjian A Custom cymbals that powered Lombardo's comeback recording.",
+    "description": "Dave Lombardo returned to Slayer after a 14-year absence for Christ Illusion (2006), whose tracks won two Best Metal Performance Grammys. Complete gear breakdown of the Pearl Masters MCX kit, Free-Floating brass snare, and Zildjian A Custom cymbals that powered Lombardo's comeback recording.",
     "seoKeywords": [
       "christ illusion drums",
       "dave lombardo return kit",
@@ -1833,10 +1833,11 @@ export const articles = {
     "ogImage": "/images/albums/christ-illusion-drums.webp",
     "intro": {
       "title": "The Comeback That Won a Grammy",
-      "content": "In 2006, Dave Lombardo returned to Slayer after a 14-year absence — his longest gap since leaving the band following Seasons in the Abyss in 1990. Christ Illusion was the album that marked his return, and it arrived with immediate critical and commercial impact: the track \"Eyes of the Insane\" won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards, making Christ Illusion the highest-profile Lombardo-era Slayer record since Reign in Blood.\n\nThe reunion was not cosmetic. Lombardo's presence transformed Christ Illusion into something the intervening records — Diabolus in Musica, God Hates Us All, and the Paul Bostaph-era output — had lacked: the particular combination of controlled aggression and rhythmic authority that only Lombardo brought to Slayer's music. Producer Josh Abraham captured that energy at NRG Studios in North Hollywood and Westlake Studios in Los Angeles, with a modern drum sound that updated the Lombardo signature without abandoning it.\n\nFor the sessions, Lombardo moved to Pearl's Masters MCX series — a mahogany-and-birch shell system that delivered a warmer, deeper tone than the Tama Artstar II he had used on Reign in Blood twenty years earlier. The darker tuning he chose for Christ Illusion reflected both the album's more atmospheric compositions and his own evolution as a player. The blast beats were still there, but so was a more textured approach to dynamics and color.\n\nThis article examines the complete gear setup Dave Lombardo used to record Christ Illusion, the Grammy context that makes the album historically significant, and the sonic differences between his 1986 and 2006 Slayer work.",
+      "content": "In 2006, Dave Lombardo returned to Slayer after a 14-year absence — his longest gap since leaving the band following Seasons in the Abyss in 1990. Christ Illusion was the album that marked his return, and it arrived with immediate critical and commercial impact: the track \"Eyes of the Insane\" won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards. A second track, \"Final Six\" from the album's 2007 limited edition, won the same award for Slayer at the 50th Grammy Awards in 2008.\n\nThe reunion was not cosmetic. Lombardo's presence transformed Christ Illusion into something the intervening records — Diabolus in Musica, God Hates Us All, and the Paul Bostaph-era output — had lacked: the particular combination of controlled aggression and rhythmic authority that only Lombardo brought to Slayer's music. Producer Josh Abraham captured that energy at NRG Studios in North Hollywood and Westlake Studios in Los Angeles, with a modern drum sound that updated the Lombardo signature without abandoning it.\n\nFor the sessions, Lombardo moved to Pearl's Masters MCX series — a mahogany-and-birch shell system that delivered a warmer, deeper tone than the Tama Artstar II he had used on Reign in Blood twenty years earlier. The darker tuning he chose for Christ Illusion reflected both the album's more atmospheric compositions and his own evolution as a player. The blast beats were still there, but so was a more textured approach to dynamics and color.\n\nThis article examines the complete gear setup Dave Lombardo used to record Christ Illusion, the Grammy context that makes the album historically significant, and the sonic differences between his 1986 and 2006 Slayer work.",
       "keyPoints": [
         "First Lombardo Slayer album since Seasons in the Abyss (1990) — a 16-year arc gap",
         "\"Eyes of the Insane\" won Grammy for Best Metal Performance at the 2007 Grammy Awards",
+        "\"Final Six\", from the 2007 limited edition, won Best Metal Performance at the 50th Grammy Awards (2008)",
         "Pearl Masters MCX kit replaced the Tama Artstar II of the Reign in Blood era",
         "Darker, deeper tuning than classic 1986 Lombardo sound",
         "Produced by Josh Abraham — modern drum sound with preserved Lombardo signature"
@@ -2080,11 +2081,11 @@ export const articles = {
       },
       {
         "question": "Is Christ Illusion Lombardo's first Slayer album after his return?",
-        "answer": "Christ Illusion (2006) was Lombardo's second stint with Slayer, but it was his first album after the major gap: he had left after Seasons in the Abyss in 1990, a 14-year absence during which Paul Bostaph recorded Divine Intervention, Undisputed Attitude, Diabolus in Musica, and God Hates Us All. Christ Illusion is the album that fully marked his comeback and captured critical attention — particularly after winning the Grammy for Best Metal Performance."
+        "answer": "Christ Illusion (2006) was Lombardo's second stint with Slayer, but it was his first album after the major gap: he had left after Seasons in the Abyss in 1990, a 14-year absence during which Paul Bostaph recorded Divine Intervention, Undisputed Attitude, Diabolus in Musica, and God Hates Us All. Christ Illusion is the album that fully marked his comeback and captured critical attention — particularly after \"Eyes of the Insane\" won the Grammy for Best Metal Performance."
       },
       {
         "question": "Did Christ Illusion win a Grammy?",
-        "answer": "Yes. The track \"Eyes of the Insane\" from Christ Illusion won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards. It was Slayer's first Grammy win. The recognition was notable not just for the band but for Lombardo specifically — it was the highest-profile Grammy recognition of his drumming career."
+        "answer": "Not the album itself — two of its tracks did. \"Eyes of the Insane\" won the Grammy Award for Best Metal Performance at the 49th Grammy Awards (February 2007), Slayer's first Grammy win. \"Final Six\", from the album's 2007 limited edition, won the same category at the 50th Grammy Awards (February 2008). Slayer's Grammy.com artist page lists two wins from five nominations."
       },
       {
         "question": "What snare did Dave Lombardo use on Christ Illusion?",
@@ -2097,7 +2098,7 @@ export const articles = {
     ],
     "conclusion": {
       "title": "The Grammy That Closed the Arc",
-      "content": "Christ Illusion is where the Lombardo story reached its commercial and critical peak. Not the raw debut of Show No Mercy, not the genre-defining precision of Reign in Blood — but the Grammy-winning comeback record that proved the 16-year arc still had trajectory.\n\nThe Pearl MCX kit and Zildjian A Custom cymbals that Lombardo chose for these sessions reflect a drummer who had evolved beyond the attack-first approach of 1986. The darker tuning, the Free-Floating brass snare, the more textured playing on tracks like \"Eyes of the Insane\" and \"Jihad\" — these are the choices of a player who had spent twenty years developing beyond blast beats and double bass onslaughts.\n\nThe Grammy Award for Best Metal Performance validated what metal fans had known since Show No Mercy: that Dave Lombardo was not just the best drummer in thrash, but one of the most significant drummers in heavy music at any tempo or genre designation. Christ Illusion gave that recognition institutional form.\n\nFor drummers studying the Lombardo catalog, Christ Illusion belongs between Seasons in the Abyss and any later work. It's the record that closed the 16-year arc and opened whatever comes next."
+      "content": "Christ Illusion is where the Lombardo story reached its commercial and critical peak. Not the raw debut of Show No Mercy, not the genre-defining precision of Reign in Blood — but the comeback record whose tracks won Slayer two Grammys, and that proved the 16-year arc still had trajectory.\n\nThe Pearl MCX kit and Zildjian A Custom cymbals that Lombardo chose for these sessions reflect a drummer who had evolved beyond the attack-first approach of 1986. The darker tuning, the Free-Floating brass snare, the more textured playing on tracks like \"Eyes of the Insane\" and \"Jihad\" — these are the choices of a player who had spent twenty years developing beyond blast beats and double bass onslaughts.\n\nThe Grammy Award for Best Metal Performance validated what metal fans had known since Show No Mercy: that Dave Lombardo was not just the best drummer in thrash, but one of the most significant drummers in heavy music at any tempo or genre designation. Christ Illusion gave that recognition institutional form.\n\nFor drummers studying the Lombardo catalog, Christ Illusion belongs between Seasons in the Abyss and any later work. It's the record that closed the 16-year arc and opened whatever comes next."
     }
   },
   "world-painted-blood-drum-setup": {
@@ -2655,7 +2656,7 @@ export const articles = {
           "cymbals": "Zildjian A Custom (Christ Illusion) → Zildjian K Custom Dark (World Painted Blood)",
           "hardware": "Tama Iron Cobra 900 (Tama-era), Pearl Demon Drive (Christ Illusion)"
         },
-        "notes": "Grammy for \"Eyes of the Insane\" (2006). Deviated to Pearl/Zildjian for Christ Illusion before returning to Tama for World Painted Blood. Second departure in 2013."
+        "notes": "Grammy for \"Eyes of the Insane\" (49th Grammy Awards, 2007). Deviated to Pearl/Zildjian for Christ Illusion before returning to Tama for World Painted Blood. Second departure in 2013."
       },
       {
         "era": "Post-Slayer",

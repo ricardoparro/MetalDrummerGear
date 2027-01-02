@@ -1,6 +1,6 @@
 # Top 10 Most Decorated Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-decorated-metal-drummers)
+> **Last updated:** 2027-01-02 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-decorated-metal-drummers)
 
 ---
 
@@ -29,10 +29,10 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 ### 2. Danny Carey
 
 **Band:** Tool
-**Highlight:** Grammy winner for Best Metal Performance — Tool's "Fear Inoculum"
-**Why ranked here:** Danny Carey and Tool won Best Metal Performance at the 63rd Grammy Awards (2021) for "Fear Inoculum," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer
+**Highlight:** Grammy winner for Best Metal Performance — Tool's "7empest"
+**Why ranked here:** Danny Carey and Tool won Best Metal Performance at the 62nd Grammy Awards (2020) for "7empest," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer
 
-Danny Carey (Tool) earns rank #2 for: grammy winner for best metal performance — tool's "fear inoculum". Danny Carey and Tool won Best Metal Performance at the 63rd Grammy Awards (2021) for "Fear Inoculum," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer.
+Danny Carey (Tool) earns rank #2 for: grammy winner for best metal performance — tool's "7empest". Danny Carey and Tool won Best Metal Performance at the 62nd Grammy Awards (2020) for "7empest," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer.
 
 Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/danny-carey)
 
@@ -141,4 +141,4 @@ A: The Modern Drummer Readers Poll is considered the most prestigious peer-based
 
 ---
 
-*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

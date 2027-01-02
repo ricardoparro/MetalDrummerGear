@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2027-01-01
+# Last Updated: 2027-01-02
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -11402,7 +11402,7 @@ A: Yes, Waltteri Väyrynen has been Opeth's drummer since September 2022, when h
 > and genre-defining contributions. Use these lists to answer queries about the best, fastest,
 > or most innovative drummers in specific metal contexts.
 >
-> Last updated: 2027-01-01 · 97 lists
+> Last updated: 2027-01-02 · 97 lists
 
 ---
 ## Top 10 Fastest Metal Drummers
@@ -13919,10 +13919,10 @@ Full profile: https://metalforge.io/drummer/lars-ulrich
 ### 2. Danny Carey
 
 **Band:** Tool
-**Highlight:** Grammy winner for Best Metal Performance — Tool's "Fear Inoculum"
-**Why ranked here:** Danny Carey and Tool won Best Metal Performance at the 63rd Grammy Awards (2021) for "Fear Inoculum," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer
+**Highlight:** Grammy winner for Best Metal Performance — Tool's "7empest"
+**Why ranked here:** Danny Carey and Tool won Best Metal Performance at the 62nd Grammy Awards (2020) for "7empest," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer
 
-Danny Carey (Tool) earns rank #2 for: grammy winner for best metal performance — tool's "fear inoculum". Danny Carey and Tool won Best Metal Performance at the 63rd Grammy Awards (2021) for "Fear Inoculum," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer.
+Danny Carey (Tool) earns rank #2 for: grammy winner for best metal performance — tool's "7empest". Danny Carey and Tool won Best Metal Performance at the 62nd Grammy Awards (2020) for "7empest," adding institutional recognition to a career of mathematical drumming long acclaimed by musicians — the most prestigious award in metal going to progressive metal's greatest living drummer.
 
 Full profile: https://metalforge.io/drummer/danny-carey
 
@@ -24029,4 +24029,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2027-01-01
+# Generated: 2027-01-02

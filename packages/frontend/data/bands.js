@@ -142,7 +142,7 @@ export const bands = {
     status: "active",
     metaTitle: "Tool - Danny Carey Drummer Profile & Gear | MetalForge",
     metaDescription: "Complete profile of Tool's legendary drummer Danny Carey. Explore his polyrhythmic genius, Sonor drum setup, sacred geometry influences, and Grammy-winning career.",
-    summary: "Tool, formed in 1990 in Los Angeles, is one of the most influential progressive metal bands, known for complex polyrhythmic compositions, unusual time signatures, visual artistry, and philosophical lyrics. With four Grammy wins and five studio albums (including the 13-year-awaited Fear Inoculum), Tool has redefined the boundaries of heavy music.",
+    summary: "Tool, formed in 1990 in Los Angeles, is one of the most influential progressive metal bands, known for complex polyrhythmic compositions, unusual time signatures, visual artistry, and philosophical lyrics. With three Grammy wins for Best Metal Performance and five studio albums (including the 13-year-awaited Fear Inoculum), Tool has redefined the boundaries of heavy music.",
     keywords: ["tool", "danny carey", "progressive metal", "polyrhythm", "drummer gear", "maynard james keenan", "lateralus", "fear inoculum", "sacred geometry", "sonor drums", "grammy winners"],
     members: [
       { name: "Maynard James Keenan", role: "vocals", period: "1990-present", notes: "Founding member" },
@@ -161,8 +161,8 @@ export const bands = {
       { title: "Undertow", year: 1993, drummer: "danny-carey", type: "Album" },
       { title: "Ænima", year: 1996, drummer: "danny-carey", type: "Album", notes: "Grammy: Best Metal Performance" },
       { title: "Lateralus", year: 2001, drummer: "danny-carey", type: "Album", notes: "Grammy: Best Metal Performance (Schism)" },
-      { title: "10,000 Days", year: 2006, drummer: "danny-carey", type: "Album", notes: "Grammy: Best Recording Package" },
-      { title: "Fear Inoculum", year: 2019, drummer: "danny-carey", type: "Album", notes: "Grammy: Best Metal Performance" }
+      { title: "10,000 Days", year: 2006, drummer: "danny-carey", type: "Album", notes: "Grammy: Best Recording Package (Adam Jones, art director)" },
+      { title: "Fear Inoculum", year: 2019, drummer: "danny-carey", type: "Album", notes: "\"7empest\" won Grammy: Best Metal Performance" }
     ],
     relatedBands: ["volto"],
     sameAs: [
@@ -175,7 +175,7 @@ export const bands = {
     faq: [
       { q: "Who is the drummer for Tool?", a: "Danny Carey has been Tool's drummer since the band's founding in 1990 and is the only drummer in the band's history, having recorded all five studio albums." },
       { q: "Why did Tool take 13 years between albums?", a: "Tool's gap between 10,000 Days (2006) and Fear Inoculum (2019) was due to legal battles with their record label and the band's meticulous creative process." },
-      { q: "How many Grammys has Tool won?", a: "Tool has won four Grammy Awards for Best Metal Performance: Ænima (1998), Schism (2002), 10,000 Days (2006 - packaging), and Fear Inoculum (2020)." },
+      { q: "How many Grammys has Tool won?", a: "Tool has won three Grammy Awards, all for Best Metal Performance: \"Ænema\" (1998), \"Schism\" (2002) and \"7empest\" (2020). The packaging of 10,000 Days also won Best Recording Package in 2007, an award credited to guitarist Adam Jones as art director." },
       { q: "What drums does Danny Carey play?", a: "Danny Carey plays Sonor SQ2 Heavy Beech drums with Paiste cymbals, Mandala electronic pads, and his signature bronze snare drum." },
       { q: "What time signature does Tool use?", a: "Tool frequently uses complex and unusual time signatures like 7/8, 5/4, 11/8, and polyrhythms. Songs like 'Schism' famously shift between multiple time signatures." },
       { q: "Is Danny Carey in the Modern Drummer Hall of Fame?", a: "Yes, Danny Carey was inducted into the Modern Drummer Hall of Fame in 2016." },

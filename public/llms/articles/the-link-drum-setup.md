@@ -6,13 +6,13 @@
 **Drummer(s):** [Mario Duplantier](/llms/drummers/mario-duplantier.md)
 **Band / Album:** Gojira — *The Link* (2003)
 **Genre:** Progressive Death Metal
-**Label:** Listenable Records
-**Studio:** Bayonne, France (self-produced)
-**Producer:** Gojira (self-produced)
+**Label:** Boycott Records (2003); reissued by Listenable Records (2005)
+**Studio:** Studio des Milans, France
+**Producer:** Gojira
 
 ## Overview
 
-Released in June 2003, "The Link" is the pivotal second album that sits at the exact midpoint of Gojira's artistic trajectory. Between the raw, lo-fi aggression of their debut "Terra Incognita" (2001) and the landmark production of "From Mars to Sirius" (2005), "The Link" captures a band — and a drummer — in the act of becoming something extraordinary.
+Released on April 18, 2003 through Boycott Records and reissued by Listenable Records in 2005, "The Link" is the pivotal second album that sits at the exact midpoint of Gojira's artistic trajectory. Between the raw, lo-fi aggression of their debut "Terra Incognita" (2001) and the landmark production of "From Mars to Sirius" (2005), "The Link" captures a band — and a drummer — in the act of becoming something extraordinary.
 
 Mario Duplantier was 22 years old when The Link was recorded. His drumming here is lean and hungry: less polished than his later studio work but bristling with the creative energy of a musician discovering his own voice. The tribal tom patterns, the dual-bass-drum interlocking grooves, and the extreme dynamic range that would define his playing on later records are all present in nascent form — you can hear the blueprint being drawn.
 
@@ -39,7 +39,7 @@ The dual bass drum configuration was already a Mario signature by this point: tw
 
 The four-tom setup — two rack toms and two floor toms — was the same configuration Mario would carry forward into From Mars to Sirius and beyond. Minimalist by death metal standards, it forced creativity within constraints, with tom patterns that function almost as melodic counterpoints to the guitar riffs.
 
-What separates The Link's drum sound from Mario's later work is the room. Recorded in Bayonne, the kit sounds tighter and more direct — less reverberant, more immediate. This gives The Link a different energy: more claustrophobic, more urgent, regardless of what brand produced it.
+What separates The Link's drum sound from Mario's later work is the room. Recorded at Studio des Milans, the kit sounds tighter and more direct — less reverberant, more immediate. This gives The Link a different energy: more claustrophobic, more urgent, regardless of what brand produced it.
 
 ### Power in a Shell: The Starclassic Snare
 
@@ -76,7 +76,6 @@ For drummers studying progressive death metal, The Link offers a rare look at th
 **Lessons from The Link:**
 - **Gear refinement is part of artistic growth** — the Performer-to-Bubinga, A/ZBT-to-K-Custom moves weren't random, they tracked Mario's evolving sound within a single long-term Tama/Zildjian relationship
 - **The musical philosophy came first** — dual kicks, four toms, extreme dynamics are all present here, years before the sound fully matured
-- **Self-production builds mastery** — by controlling their own sound, Gojira learned exactly how to capture what they heard in their heads
 - **Raw doesn't mean unrealized** — The Link's directness is a feature, not a limitation
 
 Gojira's discography cluster — from [The Link](/articles/the-link-drum-setup) through [From Mars to Sirius](/articles/from-mars-to-sirius-drum-setup) and [The Way of All Flesh](/articles/the-way-of-all-flesh-drum-setup) — traces one of modern metal's great artistic trajectories. This is where that trajectory became clear.
@@ -85,7 +84,7 @@ Gojira's discography cluster — from [The Link](/articles/the-link-drum-setup) 
 
 - Second Gojira album; transitional between Terra Incognita and From Mars to Sirius
 - Pre-endorsement era: Mario's first documented drum brand deal (Tama) didn't happen until 2010
-- Recorded and self-produced in Bayonne, France
+- Recorded at the band's own Studio des Milans, engineered by Laurent Etchemendy
 - Establishes the tribal double-bass template Mario would refine on later records
 - Raw, live-feeling drum sound that complements the album's aggressive energy
 - Pre-endorsement era — Mario's first documented drum brand deal (Tama) began in 2010, not 2003

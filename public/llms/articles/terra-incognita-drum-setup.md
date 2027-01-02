@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on March 19, 2001 through Gabriel Editions, the label the band set up for the release, "Terra Incognita" is the full-length debut of a band that had just renamed itself from Godzilla to Gojira to avoid trademark conflict with Toho's iconic monster franchise. It is the absolute origin point of the Duplantier brothers' recorded discography — the first place on tape where Mario Duplantier's drumming meets Joe Duplantier's compositions in their finished, album-length form.
+Released on March 19, 2001 through Gabriel Editions, the band's own label, "Terra Incognita" is the full-length debut of a band that had just renamed itself from Godzilla to Gojira to avoid trademark conflict with Toho's iconic monster franchise. It is the absolute origin point of the Duplantier brothers' recorded discography — the first place on tape where Mario Duplantier's drumming meets Joe Duplantier's compositions in their finished, album-length form.
 
 The album was recorded and mixed at Impuls Studio in Belgium with engineer Stephan Kraemer. In a [2001 interview with VS-Webzine](https://www.vs-webzine.com/archives/interviews/gojira-interview-62), the band said it took ten days of tracking and five days of mixing. The band produced the album itself. There was no major-label budget, no Tama signature kit, no cymbal endorsement — none of the gear infrastructure that would later define Mario's sound on "From Mars to Sirius" (2005) and "Magma" (2016). Period photographs and band interviews from the era suggest that Mario was working with whatever affordable, available equipment a young French metal drummer could put together in 2001: most likely a mid-tier Pearl Export-class kit, an entry-level steel snare, and a budget Paiste cymbal pack such as the 802 series. The honesty of that pre-endorsement reality is part of what makes Terra Incognita historically valuable.
 
@@ -94,7 +94,7 @@ A: Mario's long-running Zildjian endorsement belongs entirely to the post-endors
 
 **Q: Where and how was Terra Incognita recorded?**
 
-A: Terra Incognita was recorded and mixed at Impuls Studio in Belgium with engineer Stephan Kraemer. In a 2001 interview with VS-Webzine, the band said it took ten days of tracking and five days of mixing. The album was produced by the band and released on March 19, 2001 through Gabriel Editions, the label the band set up for the release.
+A: Terra Incognita was recorded and mixed at Impuls Studio in Belgium with engineer Stephan Kraemer. In a 2001 interview with VS-Webzine, the band said it took ten days of tracking and five days of mixing. The album was produced by the band and released on March 19, 2001 through Gabriel Editions, the band's own label.
 
 **Q: Why is Terra Incognita called Gojira's debut when the band had released earlier material?**
 

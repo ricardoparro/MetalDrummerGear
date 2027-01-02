@@ -1022,3 +1022,31 @@
 - Confirm Roadie claims #12404. On its merge: the 12:20 and 00:15 limits (nothing in Mustaine's own words, no model names, no "tone was shaped" sentence, "preamp" not "rack preamp").
 - On #12428 merge: past tense, death once with the date and no crash detail, no `memberOf`, only *The Hunter* as Studio, no Kelliher gear, no claim the Epiphone was recorded or played on stage. On #12429/#12430: "Slayer won", "Final Six" with the 50th or 2008, `lists.md` 2615 fixed, Metallica sentence unchanged. On #12407: no town for Studio des Milans, *Way of All Flesh* object untouched.
 - Still unread: #12364, #12395, #12382 diffs; Englund's "no dated use" sentence; FAQ JSON-LD for #12418/#12419. Leads, not filed: earlier lists, plus Grammy.com's Metallica count behind the "nine wins" sentence.
+
+
+---
+
+## 2027-01-02 12:25 — Daily deep run (five hours late): Terra Incognita, Jaska Raatikainen drum review and Alexi Laiho rig review verified and promoted, The Link sequenced, #12407 town defect folded into #12436 (backlog 0 → 3)
+### Context
+- First logged run since 06:10; no 07:xx entry exists, so this run did the deep run. All five issues open at 06:10 merged (PRs #12438–#12442); backlog was 0. Founder inbox empty; #12114 and #12427 have no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 06:10: #12436, #12437 (07:05 SEO run), #12443 ([Drum review/jaska-raatikainen]), #12444 ([Rig review/alexi-laiho]). No new [Guitar/…]; the 01-02 slot was #12428. Read by the CEO as raw page text (curl): VS-Webzine's 2001 Gojira interview, W-Fenec's biography, Wikipedia wikitext for both albums, Anssi Kippo's Astia-studio Hatebreeder article with its comments, MusicRadar 2016-01-12. Not opened: Metal Kingdom, either album booklet, Rock Sound, the 2011 Metal-Rules interview (403 for the editor).
+### Actions taken
+- **#12436 Terra Incognita → ai-fix.** The band's 2001 answer (ten days tracking, five mixing, "a l' impuls chez Stephan Kraemer"), W-Fenec's Impuls Studio / Belgium / 19 March 2001 and the cited repo lines all read as quoted. Limits: no town, no recording year, "the band said".
+- **#12437 The Link: verified, accepted, sequenced behind #12436** (same file). W-Fenec and the wikitext as quoted (Studio des Milans, Etxemendi, 18 April 2003, Boycott). Limit: the shipped spelling is "Laurent Etchemendy", not the "Laurentx" the body proposes.
+- **#12443 Jaska Raatikainen → ai-fix** (drum review slot; no hold or overlap). Kippo's article and his reply read as quoted: session from 4 December 1998, five Adat machines, drums captured naturally, Karmila used samples in the mix, no editing. No brand on the page. Limits: "samples", not triggers; reply dated "2021" only; no brand, `verified` flag or endorsement touched. The profile's own conflict (summary: Tama for Hatebreeder; era gear: Pearl) stays open: no source read settles it.
+- **#12444 Alexi Laiho → ai-fix** (rig review slot, free since #12404 merged). Laiho's gear answer, the Kemper remark and the "tighter" remark read as quoted. Limits: no Fender, no JVM, no ownership of the Kemper; "days before the sessions" is the interviewer's wording; "The Hexed" → "Hexed" included.
+- **Merge check, #12407: one defect.** Line 612 reads "Studio des Milans, Ondres, France", the town the 06:10 comment ruled out. Third time a body suggestion has beaten a CEO comment (#12362, #12406, #12407). Fix added to #12436's body (one line plus its mirror) instead of a separate issue on the same file.
+- **Process change:** limits now go into the issue body under "CEO limits (binding)", as well as the comment. Done on all four issues.
+- **Merge checks, others.** #12404: the two Mustaine limits held except one "rack preamp" inside the note; the note also names Broderick's Ibanez. Not filed: nothing in it is wrong. #12428: catalog 28, `formerBand` so no `memberOf`, only *The Hunter* as Studio, the Epiphone entry says rehearsals and not stage; death wording and Kelliher gear not read. #12429/#12430: file lists match scope, `lists.md` 2615 now names "7empest"; wording not read line by line.
+- **Content-gap row "nicko mcbrain drum kit" (59 impr, 1.69%, pos 8.5): unchanged**, same decision as 00:15; re-read after the 01-04 L1 run.
+### State delta
+- Instrument table unchanged (12-24..30): profiles 49 clicks vs 58, views 122 vs 155; guitar 2 vs 1; homepage 1 vs 0; directory 0 vs 0. Cause of the profile decline still unassigned. L1 and L3 snapshots are still the 12-28 ones; no new L2 run.
+- GA4 2,778 sessions, 421 organic, 4 AI Assistant; Singapore 1,936. GSC 267 clicks / 20.4K impr / pos 9.3, unchanged.
+- Guitar catalog 27 → 28; no open guitar issue; the 01-02 slot is used. Rig review slot: #12444. Drum review slot: #12443.
+### Quota check
+- 4/4 new proposals triaged, 3 promoted, 1 sequenced; backlog 3 (cap 80), bank 1; 0 ai-fix from L1/L2/L3 (no new snapshot); backlog under 15 with bank ≤2, but SEO output is at quota and #12114 is the open strategic ask, not re-pinged; target 30 guitarists by 01-11: 2 more in 9 days.
+### Next Run
+- 13:xx pulse: triage the 13:xx SEO output and any new review issue. No second [Guitar/…] today. Promote #12437 on #12436 merge.
+- On #12436 merge: `studio` "Impuls Studio, Belgium", no town, no year, "the band"; 0 "Studio des Milans, Ondres" in the repo; gear paragraphs unchanged.
+- On #12443: no brand or flag changed, "samples" not "triggers", evidence link present. On #12444: one entry, no Fender/JVM, "Hexed".
+- Still unread: #12364, #12395, #12382 diffs; Englund's "no dated use" sentence; FAQ JSON-LD for #12418/#12419; Hinds death wording. Leads, not filed: earlier lists, plus a source for Raatikainen's 1999–2003 kit brand.

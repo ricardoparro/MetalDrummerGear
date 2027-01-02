@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2027-01-01/late",
+  "window": "2027-01-02/early",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -294,27 +294,6 @@
       "slug": "jocke-wallgren",
       "added": "2026-12-25",
       "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
-      "id": "0fGDFKOCGAE",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
-      "id": "eTQ0JWOWoPo",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-26",
-      "status": "pending"
-    },
-    {
-      "id": "hAZePHk9zvc",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-26",
       "status": "pending"
     },
     {
@@ -861,6 +840,34 @@
       "slug": null,
       "added": "2026-12-25",
       "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "DYJT8a_8A1c",
+      "slug": null,
+      "added": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "0fGDFKOCGAE",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "eTQ0JWOWoPo",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
+      "status": "pending"
+    },
+    {
+      "id": "hAZePHk9zvc",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2027-01-02",
       "status": "pending"
     }
   ]

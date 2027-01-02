@@ -910,7 +910,7 @@ export const articles = {
     "year": 2008,
     "genre": "Progressive Death Metal",
     "label": "Prosthetic Records",
-    "studio": "Undercity Recordings, Los Angeles (drums) / Studio des Milans, France",
+    "studio": "Los Angeles (drums, with Logan Mader) / the band's own studio in France",
     "producer": "Joe Duplantier",
     "isAlbumArticle": true,
     "datePublished": "2026-03-25",

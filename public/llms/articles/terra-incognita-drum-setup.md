@@ -1,24 +1,24 @@
 # Mario Duplantier's Drum Setup on Gojira's Terra Incognita (2001)
 
-> How Mario Duplantier built Gojira's debut album Terra Incognita (2001) on a DIY budget kit in Bayonne, France — the pre-endorsement gear realities that began one of metal's great drumming arcs.
+> How Mario Duplantier recorded Gojira's debut album Terra Incognita (2001) on a budget kit — the pre-endorsement gear realities that began one of metal's great drumming arcs.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Mario Duplantier](/llms/drummers/mario-duplantier.md)
 **Band / Album:** Gojira — *Terra Incognita* (2001)
 **Genre:** Progressive Death Metal
 **Label:** Gabriel Editions
-**Studio:** Bayonne, France (DIY home studio)
-**Producer:** Joe Duplantier, Mario Duplantier
+**Studio:** Impuls Studio, Belgium
+**Producer:** Gojira
 
 ## Overview
 
-Released on June 16, 2001 through the tiny French label Gabriel Editions, "Terra Incognita" is the full-length debut of a band that had just renamed itself from Godzilla to Gojira to avoid trademark conflict with Toho's iconic monster franchise. It is the absolute origin point of the Duplantier brothers' recorded discography — the first place on tape where Mario Duplantier's drumming meets Joe Duplantier's compositions in their finished, album-length form.
+Released on March 19, 2001 through Gabriel Editions, the label the band set up for the release, "Terra Incognita" is the full-length debut of a band that had just renamed itself from Godzilla to Gojira to avoid trademark conflict with Toho's iconic monster franchise. It is the absolute origin point of the Duplantier brothers' recorded discography — the first place on tape where Mario Duplantier's drumming meets Joe Duplantier's compositions in their finished, album-length form.
 
-The album was tracked in Bayonne, France, in what was effectively a DIY home studio environment. There was no major-label budget, no name producer, no Tama signature kit, no cymbal endorsement — none of the gear infrastructure that would later define Mario's sound on "From Mars to Sirius" (2005) and "Magma" (2016). Period photographs and band interviews from the era suggest that Mario was working with whatever affordable, available equipment a young French metal drummer could put together in 2001: most likely a mid-tier Pearl Export-class kit, an entry-level steel snare, and a budget Paiste cymbal pack such as the 802 series. The honesty of that pre-endorsement reality is part of what makes Terra Incognita historically valuable.
+The album was recorded and mixed at Impuls Studio in Belgium with engineer Stephan Kraemer. In a [2001 interview with VS-Webzine](https://www.vs-webzine.com/archives/interviews/gojira-interview-62), the band said it took ten days of tracking and five days of mixing. The band produced the album itself. There was no major-label budget, no Tama signature kit, no cymbal endorsement — none of the gear infrastructure that would later define Mario's sound on "From Mars to Sirius" (2005) and "Magma" (2016). Period photographs and band interviews from the era suggest that Mario was working with whatever affordable, available equipment a young French metal drummer could put together in 2001: most likely a mid-tier Pearl Export-class kit, an entry-level steel snare, and a budget Paiste cymbal pack such as the 802 series. The honesty of that pre-endorsement reality is part of what makes Terra Incognita historically valuable.
 
-What is already audible on this debut, even through the rough production, is the architecture of Mario's mature style: a strong preference for tom-driven, tribal phrasing; controlled, grooving double bass rather than constant blast; restrained cymbal use; and an emphasis on dynamics and patience that was unusual in 2001 death metal. The band was still finding its sonic identity — the production is rawer, the mix is less defined, and the songs occasionally betray the limits of the room they were recorded in — but the DNA of what would later become "environmental metal" is already there.
+What is already audible on this debut, even through the rough production, is the architecture of Mario's mature style: a strong preference for tom-driven, tribal phrasing; controlled, grooving double bass rather than constant blast; restrained cymbal use; and an emphasis on dynamics and patience that was unusual in 2001 death metal. The band was still finding its sonic identity — the production is rawer and the mix is less defined — but the DNA of what would later become "environmental metal" is already there.
 
-This article walks through what Mario most likely played on Terra Incognita, how the Bayonne DIY recording shaped the sound, and why this album matters as the 2001 origin of one of modern metal's most important drumming careers. Because the gear details from this period are not fully documented in any official source, we hedge throughout — flagging what is confirmed, what is strongly suggested by photographs and interviews, and what is a reasonable inference based on the European metal gear landscape of the time.
+This article walks through what Mario most likely played on Terra Incognita, where the album was recorded, and why this album matters as the 2001 origin of one of modern metal's most important drumming careers. Because the gear details from this period are not fully documented in any official source, we hedge throughout — flagging what is confirmed, what is strongly suggested by photographs and interviews, and what is a reasonable inference based on the European metal gear landscape of the time.
 
 ## Gear Breakdown
 
@@ -35,9 +35,9 @@ No definitive gear list exists for the Terra Incognita sessions. Mario Duplantie
 
 The configuration heard on the album is consistent with what later became Mario's signature layout in miniature: a four-tom setup (two rack toms, two floor toms) anchored by either a single kick used with a chain-drive double pedal or, in some live photos from this period, twin 20-22" bass drums. The tribal tom phrasing that would later define "Flying Whales" and "L'Enfant Sauvage" is already present in embryonic form on tracks like "Clone" and "Lizard Skin" — the kit was simple, but the language Mario was developing on it was not.
 
-The shells on a kit of this class would have been a mahogany/poplar hybrid rather than the birch/bubinga of Mario's later Tama Starclassic. The result, audible in the recording, is a darker, more midrange-heavy tom tone with less attack and less low-end definition than later Gojira records. That sonic character is partly a function of the room — a DIY Bayonne home studio with no acoustic treatment — and partly a function of the shells themselves.
+The shells on a kit of this class would have been a mahogany/poplar hybrid rather than the birch/bubinga of Mario's later Tama Starclassic. The result, audible in the recording, is a darker, more midrange-heavy tom tone with less attack and less low-end definition than later Gojira records. That sonic character is partly a function of the shells themselves.
 
-For drummers studying Mario's evolution, the takeaway from Terra Incognita is not the gear but the consistency of approach. Even on an affordable kit in an untreated room, the rhythmic vocabulary is recognizable. The signature would catch up to the player later.
+For drummers studying Mario's evolution, the takeaway from Terra Incognita is not the gear but the consistency of approach. Even on an affordable kit, the rhythmic vocabulary is recognizable. The signature would catch up to the player later.
 
 ### A Generic Steel or Wood Snare
 
@@ -59,19 +59,20 @@ The cymbal layout itself, however, is already restrained and musical. Mario is n
 
 Terra Incognita is not the best-sounding Gojira album, and it is not the album most fans reach for first. It is, however, the album where one of modern metal's most important drumming careers begins on tape — and that historical weight is the editorial reason it deserves its own gear breakdown.
 
-What Mario Duplantier did in Bayonne in 2001 was not glamorous. He recorded a metal debut on a budget kit, in an untreated room, with no producer and no endorsement, for a small French label that most international listeners had never heard of. The gear was generic. The production was rough. The reach was local.
+What Mario Duplantier did in 2001 was not glamorous. He recorded a metal debut on a budget kit, with no endorsement, for a small French label that most international listeners had never heard of. The gear was generic. The production was rough. The reach was local.
 
 What is remarkable, listening back twenty-five years later, is how much of Mario's mature voice is already audible through that roughness. The four-tom tribal phrasing, the grooving double bass, the dynamic patience, the restrained cymbal work — all of it is here, in embryonic form, on a kit that cost less than what his Zildjian cymbal rig alone would cost on Magma fifteen years later.
 
-That is the editorial value of being honest about pre-endorsement gear. The lesson of Terra Incognita is not "buy a Pearl Export." It is that the player matters more than the equipment, and that the rhythmic instincts a drummer develops in their early twenties — on whatever gear they can afford — will define the rest of their career. Mario Duplantier became Mario Duplantier on a budget kit in a Bayonne home studio in 2001. The Tama, the Zildjian signature cymbals, the signature sticks, the world tours, the Grammy nominations — all of it came later, built on the foundation that this album documents.
+That is the editorial value of being honest about pre-endorsement gear. The lesson of Terra Incognita is not "buy a Pearl Export." It is that the player matters more than the equipment, and that the rhythmic instincts a drummer develops in their early twenties — on whatever gear they can afford — will define the rest of their career. Mario Duplantier became Mario Duplantier on a budget kit in 2001. The Tama, the Zildjian signature cymbals, the signature sticks, the world tours, the Grammy nominations — all of it came later, built on the foundation that this album documents.
 
 For drummers studying Gojira's arc, Terra Incognita is where the story starts. The signature gear and the breakthrough records come next.
 
 ## Key Facts
 
-- Gojira's full-length debut, released June 16, 2001 on Gabriel Editions
-- Recorded in Bayonne, France in a DIY home-studio setup
-- Self-produced by Joe and Mario Duplantier with no external producer or major-label budget
+- Gojira's full-length debut, released March 19, 2001 on Gabriel Editions
+- Recorded and mixed at Impuls Studio, Belgium, with engineer Stephan Kraemer
+- Ten days of tracking and five of mixing, by the band's own account
+- Produced by the band; released on their own label, Gabriel Editions
 - First album under the Gojira name after the band renamed from Godzilla in 2001
 - Pre-endorsement era: Mario played affordable, available gear rather than the Tama / Zildjian signature setup he would later become known for
 - Pre-endorsement era — no Tama, no Zildjian endorsement, no signature products yet
@@ -93,7 +94,7 @@ A: Mario's long-running Zildjian endorsement belongs entirely to the post-endors
 
 **Q: Where and how was Terra Incognita recorded?**
 
-A: Terra Incognita was self-produced by Joe Duplantier and Mario Duplantier in a DIY home-studio environment in Bayonne, France, and released on June 16, 2001 through the small French label Gabriel Editions. There was no name producer, no commercial studio, and no significant budget for outboard gear or acoustic treatment. The drums were close-mic'd into an untreated room with minimal ambience.
+A: Terra Incognita was recorded and mixed at Impuls Studio in Belgium with engineer Stephan Kraemer. In a 2001 interview with VS-Webzine, the band said it took ten days of tracking and five days of mixing. The album was produced by the band and released on March 19, 2001 through Gabriel Editions, the label the band set up for the release.
 
 **Q: Why is Terra Incognita called Gojira's debut when the band had released earlier material?**
 

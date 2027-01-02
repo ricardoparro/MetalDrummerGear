@@ -7,7 +7,7 @@
 **Band / Album:** Gojira — *From Mars to Sirius* (2005)
 **Genre:** Progressive Death Metal
 **Label:** Listenable Records
-**Studio:** Studio des Milans, Ondres, France (drums recorded at Le Florida, Agen)
+**Studio:** Studio des Milans, France (drums recorded at Le Florida, Agen)
 **Producer:** Gojira (self-produced)
 
 ## Overview

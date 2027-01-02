@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-31 · 71 drummers covered
+> Last updated: 2027-01-02 · 71 drummers covered
 
 ---
 
@@ -1804,7 +1804,7 @@ Mario Duplantier's 2001 setup behind Gojira's (then Godzilla) debut Terra Incogn
 - **Notable:** Gojira reached global headliner status in this era — headlining Download Festival, supporting Metallica at stadiums on the M72 World Tour, and performing at the Paris Olympics 2024 opening ceremony. Fortitude (2021) earned a Grammy nomination. The Starclassic Bubinga is Mario's most personal and refined kit to date.
 
 **Price Evolution:**
-- 2001: $2,828 (Original Purchase) — Terra Incognita recording — Bayonne DIY dual-kick setup
+- 2001: $2,828 (Original Purchase) — Terra Incognita recording
 - 2010: $9,000 (The Way of All Flesh era) — Signed with Tama drums and switched to Zildjian cymbals during The Way of All Flesh touring cycle
 - 2021: $18,000 (Fortitude era) — Switch to Tama Starclassic Bubinga kit; Tama Mario Duplantier signature sticks launched
 - 2026: $5,231 (Current adjusted) — Inflation-adjusted value of original 2001 setup

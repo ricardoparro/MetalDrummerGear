@@ -5754,13 +5754,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2001,
     "genre": "Progressive Death Metal",
     "title": "Mario Duplantier's Drum Setup on Gojira's Terra Incognita (2001)",
-    "description": "How Mario Duplantier built Gojira's debut album Terra Incognita (2001) on a DIY budget kit in Bayonne, France — the pre-endorsement gear realities that began one of metal's great drumming arcs.",
+    "description": "How Mario Duplantier recorded Gojira's debut album Terra Incognita (2001) on a budget kit — the pre-endorsement gear realities that began one of metal's great drumming arcs.",
     "ogImage": "/images/albums/terra-incognita-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2027-01-02",
     "isAlbumArticle": true,
     "label": "Gabriel Editions",
-    "producer": "Joe Duplantier, Mario Duplantier"
+    "producer": "Gojira"
   },
   "from-mars-to-sirius-drum-setup": {
     "moduleFile": "mario-duplantier",

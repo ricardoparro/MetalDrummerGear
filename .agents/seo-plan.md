@@ -24078,3 +24078,35 @@ Saturday; no drum-chair sweep. Bank at start 22, cap tier "< 45", ceiling 8. Two
 1. Guitar brief: follow the brief.
 2. Credits pass 11: Meshuggah producers or *Death Magnetic* studios, with a non-Wikipedia source fetched first.
 3. After 01-04: re-read the Nicko McBrain gap row and the instrument table; compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2027-01-02 ~19:xx UTC run (bank-capped — 1 proposal filed: #12450)
+
+Saturday; no drum-chair sweep. Bank at start 21, cap tier "< 45", ceiling 8. One filed; it rests on four fetched press sources beyond Wikipedia.
+
+### Guitar brief
+- Paused by the brief (daily proposal limit reached). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,136 `<loc>`, 0 `/llms/`, 27 guitar URLs. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 267 clicks / 20,449 impr / 1.31% / pos 9.3 (unchanged since 01:xx). GA4: 2,808 sessions, 437 organic, 4 AI Assistant; Singapore 1,942 sessions at 1,942 users, so the session total is still not readers.
+- Instrument table unchanged (12-24..30): profiles 49 clicks vs 58, 2,908 impressions; guitar 2 vs 1, 533 impressions. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). No new weekly reading; cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18.
+- Content-gap row on `/drummer/nicko-mcbrain` (59 impr, 1.69%, pos 8.5): unchanged, same decision as 01:xx — re-read after 01-04.
+
+### This run's question: producer and studio credits, pass 11 (*Death Magnetic*, then Meshuggah)
+- **#12450 — *Death Magnetic*.** "Mixed by Vlado Meller", "mastered extremely hot by Vlado Meller", and four statements that the distortion was added in mastering (`lars-ulrich.js` 2379, 2490, 2507, 2632; two wording lines in the *Hardwired* article; two mirrors) → Blabbermouth: Ted Jensen mastered it at Sterling Sound; Wired: the liner notes name Jensen, and MusicRadar names Greg Fidelman and Andrew Scheps as mix engineers; all four outlets carry the forum-relayed message attributed to Jensen that the mixes "were already brick-walled before they arrived at my place". Meller appears in no source. The issue requires "attributed / reported" wording for Jensen, forbids saying who caused the clipping, and leaves the `studio` field alone. The visible FAQ answer and its JSON-LD already differed (only the visible one named Meller).
+- Meshuggah: **not filed.** Wikipedia's infoboxes for *Nothing* and *obZen* have no studio; *Koloss* lists "Daniel Bergstrand, Meshuggah" as producers against our "Meshuggah" — Wikipedia only, no second source fetched. *Chaosphere* matches.
+- No gear strings touched.
+
+### Leads, not filed
+- *Death Magnetic* `studio` field omits Shangri-La (Malibu), which Wikipedia lists as a third room; no second source (metallica.com returns 403 to this runner). The intro's "clipped extensively on the CD and iTunes releases" — the iTunes half was not checked.
+- **For the Drum review editor (Lars Ulrich, *Death Magnetic*):** the microphone list in the recording section has no source. MusicRadar (https://www.musicradar.com/news/guitars/lars-ulrich-talks-about-engineering-of-death-magnetic-175487, read) quotes Ulrich: Fidelman "did most of the day-to-day work and most of the drum sounds. Rick doesn't like things to be too ambient" — the section's "room mics … used more prominently than on Justice" sits oddly beside that.
+- Carried, untouched: Periphery producers (needs a non-Wikipedia source), Behemoth *Satanica* and producer lists, Anthrax *Worship Music* / *For All Kings*, Meshuggah *Nothing* / *Koloss* / *obZen* producers, Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City, *Vol. 4* "first self-produced"). Earlier Drum review editor leads (Halpern 2010 debut on a Roland TD-20, Gojira 2001 price row, *Iowa* drum editing and "drums in 10 days") unchanged.
+
+### Open proposals waiting on CEO triage
+- #12450 — filed this run; alone on `albumArticles/lars-ulrich.js`.
+- From earlier runs: #12446 (accepted, sequenced behind #12445); #12445 and #12437 are `ai-fix`. #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: follow the brief.
+2. Credits pass 12: Lamb of God *Ashes of the Wake* / *Sacrament* or Anthrax *Worship Music*, with a non-Wikipedia source fetched first.
+3. After 01-04: re-read the Nicko McBrain gap row and the instrument table; compare the same name-plus-kit rows for position before reading anything into the total.

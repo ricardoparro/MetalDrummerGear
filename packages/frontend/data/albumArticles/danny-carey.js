@@ -15,7 +15,7 @@ export const articles = {
     "country": "USA",
     "isAlbumArticle": true,
     "datePublished": "2026-03-13",
-    "dateModified": "2026-03-13",
+    "dateModified": "2027-01-02",
     "author": "MetalForge Editorial",
     "title": "What's In Danny Carey's Mind-Bending Kit: Complete Gear Breakdown",
     "description": "Discover the exact drums, cymbals, and gear behind Danny Carey's legendary sound. Complete breakdown of his massive Sonor SQ2 setup, Paiste cymbals, Mandala electronic pads, and the philosophy behind one of rock's most innovative drummers.",
@@ -32,11 +32,11 @@ export const articles = {
     "ogImage": "/images/drummers/danny-carey.webp",
     "intro": {
       "title": "The Thinking Man's Drummer",
-      "content": "Danny Carey isn't just Tool's drummer — he's a polyrhythmic philosopher, a sonic architect, and arguably the most innovative drummer in modern heavy music. At 6'5\" tall behind one of the most massive drum kits in rock, he creates soundscapes that blur the line between heavy metal and sacred geometry.\n\nBorn May 10, 1961, in Lawrence, Kansas, Danny grew up in a musical household where his father exposed him to jazz legends. He joined Tool in 1990 alongside Maynard James Keenan, Adam Jones, and Paul D'Amour, and has been the rhythmic backbone of one of the most successful progressive metal bands ever since.\n\nWhat makes Danny Carey unique isn't just his technical ability — though he has that in spades. It's his approach to drumming as a meditative, mathematical practice. He incorporates sacred geometry, the Fibonacci sequence, and concepts from metaphysics into his compositions. His viral \"Pneuma\" drum performance has been viewed millions of times, showing that even in the age of TikTok, there's an audience for genuine virtuosity.\n\nFour Grammy Awards, induction into the Modern Drummer Hall of Fame in 2016, and a discography that includes some of the most acclaimed albums in progressive metal history — Danny has achieved legendary status. This article explores every piece of gear that helps him create Tool's unmistakable sound.",
+      "content": "Danny Carey isn't just Tool's drummer — he's a polyrhythmic philosopher, a sonic architect, and arguably the most innovative drummer in modern heavy music. At 6'5\" tall behind one of the most massive drum kits in rock, he creates soundscapes that blur the line between heavy metal and sacred geometry.\n\nBorn May 10, 1961, in Lawrence, Kansas, Danny grew up in a musical household where his father exposed him to jazz legends. He joined Tool in 1990 alongside Maynard James Keenan, Adam Jones, and Paul D'Amour, and has been the rhythmic backbone of one of the most successful progressive metal bands ever since.\n\nWhat makes Danny Carey unique isn't just his technical ability — though he has that in spades. It's his approach to drumming as a meditative, mathematical practice. He incorporates sacred geometry, the Fibonacci sequence, and concepts from metaphysics into his compositions. His viral \"Pneuma\" drum performance has been viewed millions of times, showing that even in the age of TikTok, there's an audience for genuine virtuosity.\n\nThree Grammy Awards with Tool, induction into the Modern Drummer Hall of Fame in 2016, and a discography that includes some of the most acclaimed albums in progressive metal history — Danny has achieved legendary status. This article explores every piece of gear that helps him create Tool's unmistakable sound.",
       "keyPoints": [
         "Sonor Drums endorsee with massive SQ2 Heavy Beech setup",
         "Pioneer of Mandala electronic drum pad integration",
-        "Four-time Grammy Award winner with Tool",
+        "Three-time Grammy Award winner with Tool (Best Metal Performance: \"Ænema\", \"Schism\", \"7empest\")",
         "Modern Drummer Hall of Fame inductee (2016)",
         "Incorporates sacred geometry and polyrhythms into compositions",
         "Standing 6'5\" — one of the tallest drummers in rock"
@@ -385,7 +385,7 @@ export const articles = {
     "producer": "Tool",
     "isAlbumArticle": true,
     "datePublished": "2026-03-16",
-    "dateModified": "2026-12-31",
+    "dateModified": "2027-01-02",
     "author": "MetalForge Editorial",
     "title": "Fear Inoculum Drum Setup: Danny Carey's Grammy-Winning Sound",
     "description": "Complete breakdown of Danny Carey's drum gear on Tool's Fear Inoculum. Discover the Sonor SQ2 kit, Mandala pads, Paiste cymbals, and the recording techniques behind the viral 'Pneuma' performance.",
@@ -400,9 +400,9 @@ export const articles = {
     "ogImage": "/images/albums/fear-inoculum-drums.webp",
     "intro": {
       "title": "13 Years in the Making",
-      "content": "On August 30, 2019, Tool released \"Fear Inoculum\" — their first album in 13 years. The wait was worth it. Debuting at #1 on the Billboard 200 and winning the Grammy for Best Metal Performance, the album showcased Danny Carey at the absolute peak of his powers.\n\nThe extended absence wasn't due to creative drought. Legal battles with their former label consumed years, while the band meticulously crafted an album that would justify the extraordinary anticipation. For Danny Carey, this meant pushing his already-legendary drumming into new territory — longer form compositions, more intricate polyrhythms, and deeper integration of electronic elements.\n\nWhat emerged was Tool's most ambitious work. Songs averaging over 10 minutes each. Time signatures that defy easy analysis. Performances that blend acoustic drum power with electronic textures in ways no metal band had attempted. And at the center of it all, Carey's massive Sonor kit and Mandala pad array, creating sounds that are uniquely Tool.\n\nThe \"Pneuma\" drum cam video, released alongside the album, went viral with over 25 million views — not because of flashy showmanship, but because viewers recognized they were witnessing a master at work. This article breaks down every piece of gear Danny used to create this Grammy-winning sound.",
+      "content": "On August 30, 2019, Tool released \"Fear Inoculum\" — their first album in 13 years. The wait was worth it. Debuting at #1 on the Billboard 200, with its song \"7empest\" winning Best Metal Performance at the 62nd Grammy Awards (2020), the album showcased Danny Carey at the absolute peak of his powers.\n\nThe extended absence wasn't due to creative drought. Legal battles with their former label consumed years, while the band meticulously crafted an album that would justify the extraordinary anticipation. For Danny Carey, this meant pushing his already-legendary drumming into new territory — longer form compositions, more intricate polyrhythms, and deeper integration of electronic elements.\n\nWhat emerged was Tool's most ambitious work. Songs averaging over 10 minutes each. Time signatures that defy easy analysis. Performances that blend acoustic drum power with electronic textures in ways no metal band had attempted. And at the center of it all, Carey's massive Sonor kit and Mandala pad array, creating sounds that are uniquely Tool.\n\nThe \"Pneuma\" drum cam video, released alongside the album, went viral with over 25 million views — not because of flashy showmanship, but because viewers recognized they were witnessing a master at work. This article breaks down every piece of gear Danny used to create this Grammy-winning sound.",
       "keyPoints": [
-        "First Tool album in 13 years — won Grammy for Best Metal Performance",
+        "First Tool album in 13 years — \"7empest\" won Grammy for Best Metal Performance",
         "Self-produced; recorded at Henson, United Recording and The Loft in Los Angeles (March 2018 – January 2019)",
         "Features extensive Mandala pad integration alongside acoustic drums",
         "The \"Pneuma\" drum cam became one of the most-watched drum videos ever"

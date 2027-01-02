@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/danny-carey"
 source: "https://metalforge.io"
-last_updated: "2026-12-30"
+last_updated: "2027-01-02"
 ---
 
 # Danny Carey — Drum Kit & Gear Setup
@@ -50,14 +50,14 @@ Standing at 6'5" (196 cm), Carey is an imposing presence behind his massive Sono
 
 - **1990** — Formed Tool in Los Angeles with Maynard James Keenan, Adam Jones, and Paul D'Amour
 - **1993** — Released debut album "Undertow," establishing Tool's unique sound
-- **1996** — Released "Ænima," winning Grammy for "Ænima" (Best Metal Performance)
+- **1996** — Released "Ænima"; its song "Ænema" won Best Metal Performance at the 40th Grammy Awards (1998)
 - **2001** — Released "Lateralus," considered a progressive metal masterpiece
 - **2002** — Won Grammy for "Schism" (Best Metal Performance)
 - **2006** — Released "10,000 Days," debuting at #1 on Billboard
-- **2007** — Won Grammy for "Vicarious" (Best Recording Package)
+- **2007** — "10,000 Days" won Best Recording Package at the 49th Grammy Awards, credited to Adam Jones as art director; "Vicarious" was nominated for Best Hard Rock Performance
 - **2016** — Inducted into Modern Drummer Hall of Fame
 - **2019** — Released "Fear Inoculum" after 13-year wait, debuting at #1
-- **2020** — Won Grammy for "Fear Inoculum" (Best Metal Performance)
+- **2020** — Won Grammy for "7empest" (Best Metal Performance, 62nd Grammy Awards)
 
 ## Style & Influences
 
@@ -245,4 +245,4 @@ Dated brand-endorsement timeline: [Danny Carey's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

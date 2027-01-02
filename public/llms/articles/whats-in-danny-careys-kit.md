@@ -15,7 +15,7 @@ Born May 10, 1961, in Lawrence, Kansas, Danny grew up in a musical household whe
 
 What makes Danny Carey unique isn't just his technical ability — though he has that in spades. It's his approach to drumming as a meditative, mathematical practice. He incorporates sacred geometry, the Fibonacci sequence, and concepts from metaphysics into his compositions. His viral "Pneuma" drum performance has been viewed millions of times, showing that even in the age of TikTok, there's an audience for genuine virtuosity.
 
-Four Grammy Awards, induction into the Modern Drummer Hall of Fame in 2016, and a discography that includes some of the most acclaimed albums in progressive metal history — Danny has achieved legendary status. This article explores every piece of gear that helps him create Tool's unmistakable sound.
+Three Grammy Awards with Tool, induction into the Modern Drummer Hall of Fame in 2016, and a discography that includes some of the most acclaimed albums in progressive metal history — Danny has achieved legendary status. This article explores every piece of gear that helps him create Tool's unmistakable sound.
 
 ## Gear Breakdown
 
@@ -82,7 +82,7 @@ The "Pneuma" video didn't go viral because of the gear. It went viral because mi
 
 - Sonor Drums endorsee with massive SQ2 Heavy Beech setup
 - Pioneer of Mandala electronic drum pad integration
-- Four-time Grammy Award winner with Tool
+- Three-time Grammy Award winner with Tool (Best Metal Performance: "Ænema", "Schism", "7empest")
 - Modern Drummer Hall of Fame inductee (2016)
 - Incorporates sacred geometry and polyrhythms into compositions
 - Standing 6'5" — one of the tallest drummers in rock
@@ -124,4 +124,4 @@ A: Danny Carey's Sonor SQ2 Heavy Beech kit is a fully custom instrument and repr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-02 · Source: [MetalForge.io](https://metalforge.io)*

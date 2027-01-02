@@ -376,5 +376,12 @@
     "slot": "daily",
     "slug": "dave-mustaine",
     "result": "proposed"
+  },
+  {
+    "date": "2027-01-02",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "jaska-raatikainen",
+    "result": "proposed"
   }
 ]

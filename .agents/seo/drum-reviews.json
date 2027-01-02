@@ -129,5 +129,10 @@
     "date": "2027-01-01",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12403"
+  },
+  "jaska-raatikainen": {
+    "date": "2027-01-02",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12443"
   }
 }

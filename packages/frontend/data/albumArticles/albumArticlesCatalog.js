@@ -2126,7 +2126,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear behind Danny Carey's legendary sound. Complete breakdown of his massive Sonor SQ2 setup, Paiste cymbals, Mandala electronic pads, and the philosophy behind one of rock's most innovative drummers.",
     "ogImage": "/images/drummers/danny-carey.webp",
     "datePublished": "2026-03-13",
-    "dateModified": "2026-03-13",
+    "dateModified": "2027-01-02",
     "isAlbumArticle": true,
     "articleType": "drummer-kit",
     "band": "Tool",
@@ -2155,7 +2155,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Danny Carey's drum gear on Tool's Fear Inoculum. Discover the Sonor SQ2 kit, Mandala pads, Paiste cymbals, and the recording techniques behind the viral 'Pneuma' performance.",
     "ogImage": "/images/albums/fear-inoculum-drums.webp",
     "datePublished": "2026-03-16",
-    "dateModified": "2026-12-31",
+    "dateModified": "2027-01-02",
     "isAlbumArticle": true,
     "label": "RCA Records / Tool Dissectional",
     "producer": "Tool"
@@ -5901,10 +5901,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mario Duplantier's early drum kit on Gojira's The Link (2003). Discover his Tama Starclassic Performer setup, Zildjian cymbals, and how this record bridged Terra Incognita's raw energy and From Mars to Sirius's landmark sound.",
     "ogImage": "/images/albums/the-link-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2027-01-02",
     "isAlbumArticle": true,
-    "label": "Listenable Records",
-    "producer": "Gojira (self-produced)"
+    "label": "Boycott Records (2003); reissued by Listenable Records (2005)",
+    "producer": "Gojira"
   },
   "fortitude-drum-setup": {
     "moduleFile": "mario-duplantier",
@@ -8268,7 +8268,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Cannibal Corpse's The Bleeding (1994). Paul Mazurkiewicz's pre-endorsement Pearl kit, Scott Burns's final CC production at Morrisound, Chris Barnes's last album, and the most accessible death metal record of the era.",
     "ogImage": "/images/albums/the-bleeding-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Cannibal Corpse",
     "bands": [
@@ -8377,7 +8377,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Cannibal Corpse's Gallery of Suicide (1998). Paul Mazurkiewicz's transitional Pearl kit, Jim Morris's final Morrisound CC production, Pat O'Brien's debut, and the last Tampa-recorded chapter of the Corpsegrinder consolidation era.",
     "ogImage": "/images/albums/gallery-of-suicide-drums.webp",
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Cannibal Corpse",
     "bands": [
@@ -8404,7 +8404,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Cannibal Corpse's Gore Obsessed (2002). Paul Mazurkiewicz's solidifying Pearl Reference and Meinl rig, Neil Kernon's Sonic Ranch production, and the bridge album connecting Bloodthirst to The Wretched Spawn and Kill.",
     "ogImage": "/images/albums/gore-obsessed-drums.webp",
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Cannibal Corpse",
     "bands": [
@@ -8431,7 +8431,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Paul Mazurkiewicz's brutal kit on The Wretched Spawn (2004) — the mature Pearl Reference and Meinl rig behind Cannibal Corpse's ninth album, tracked with producer Neil Kernon at Sonic Ranch on the run-up to Kill.",
     "ogImage": "/images/albums/the-wretched-spawn-drums.webp",
     "datePublished": "2026-07-02",
-    "dateModified": "2026-07-02",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Cannibal Corpse",
     "bands": [
@@ -8458,7 +8458,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Cannibal Corpse's Kill (2006). Paul Mazurkiewicz's mature Pearl Reference and Meinl rig, Erik Rutan's Mana Recording Studios production, and the 'return to brutality' album that reunited Rob Barrett with the band.",
     "ogImage": "/images/albums/kill-drums.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Cannibal Corpse",
     "bands": [
